@@ -2,7 +2,15 @@
 import  { useState } from "react";
 import emailjs from '@emailjs/browser';
 import {motion} from "framer-motion"
-
+import {
+  FaLinkedin,
+  FaFacebook,
+  FaInstagram,
+  FaPinterest,
+  FaTwitter,
+  FaYoutube,
+  FaWhatsapp,
+} from "react-icons/fa";
 const ContactPage = () => {
    const [formData, setFormData] = useState({
     user_name: "",
@@ -135,27 +143,40 @@ const ContactPage = () => {
           <div className="flex flex-col gap-6">
             <div className="bg-white p-8 rounded-2xl shadow-md">
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Our Office</h3>
-              <p className="text-gray-600">RZ 2 & @A Ashok Park West Sagar Pur</p>
+              <p className="text-gray-600">RZ 2 & @A Ashok Park, West Sagarpur, Delhi, 110046 </p>
             </div>
             <div className="bg-white p-8 rounded-2xl shadow-md">
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Email Us</h3>
-              <p className="text-gray-600">info@travelandtours.com</p>
+              <p className="text-gray-600">support@benevolent.world</p>
             </div>
             <div className="bg-white p-8 rounded-2xl shadow-md">
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Call Us</h3>
-              <p className="text-gray-600">+91 9871047857</p>
+              <p className="text-gray-600">+919871047857</p>
+              <p className="text-gray-600">  01143501378</p>
             </div>
             <div className="bg-white p-8 rounded-2xl shadow-md">
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Follow Us</h3>
               <div className="flex gap-4 mt-2">
-                <a href="https://www.facebook.com/" className="text-sky-600 hover:text-sky-800 font-medium">
-                  Facebook
+                <a href="https://www.facebook.com/profile.php?id=61583518707287" className=" hover:text-sky-800 font-medium">
+                 <FaFacebook /> 
                 </a>
-                <a href="https://www.instagram.com/" className="text-sky-600 hover:text-sky-800 font-medium">
-                  Instagram
+                <a href="https://www.instagram.com/su.pport874/" className="hover:text-sky-800">
+                  <FaInstagram />
                 </a>
-                <a href="https://www.twitter.com/" className="text-sky-600 hover:text-sky-800 font-medium">
-                  Twitter
+                 <a href="https://wa.me/919871047857" className="hover:text-sky-800 ">
+                  <FaWhatsapp />
+                </a>
+                <a href="https://x.com/Benev35149World" className=" hover:text-sky-800 ">
+                  <FaTwitter />
+                </a>
+                <a href="https://www.linkedin.com/in/benevolent-world-700091284/" className=" hover:text-sky-800 ">
+                  <FaLinkedin />
+                </a>
+                <a href="https://in.pinterest.com/benevolentworld/" className=" hover:text-sky-800 ">
+                  <FaPinterest />
+                </a>
+                <a href="https://www.youtube.com/@BenevolentWorld-t4f" className=" hover:text-sky-800 ">
+                  <FaYoutube />
                 </a>
               </div>
             </div>

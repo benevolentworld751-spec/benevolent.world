@@ -46,9 +46,7 @@ app.use("/api/payment", paymentRoutes);
 
 const PORT = process.env.PORT || 5000;
 
-// ==========================================
 // 🚀 PRODUCTION MODE (Render)
-// ==========================================
 if (process.env.NODE_ENV_CUSTOM === "production") {
   app.use(express.static(path.join(__dirname, "/client/dist")));
 

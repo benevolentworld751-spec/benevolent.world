@@ -33,13 +33,17 @@ const AskAIModal = ({
           value={prompt}
           onChange={(e) => setPrompt(e.target.value)}
           placeholder="Ask anything"
-          className="w-full h-32 p-3 rounded-lg border border-zinc-300 dark:border-zinc-700 bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-white resize-none outline-none focus:ring-2 focus:ring-blue-500"
+          className="w-full h-32 p-3 rounded-lg border border-zinc-300 dark:border-zinc-700
+           bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-white 
+           resize-none outline-none focus:ring-2 focus:ring-blue-500"
         />
 
         <div className="mt-5 flex justify-end gap-3">
           <button
             onClick={onClose}
-            className="px-4 py-2 bg-gray-300 dark:bg-zinc-700 text-zinc-800 dark:text-white rounded-lg hover:bg-gray-400 dark:hover:bg-zinc-600 transition"
+            className="px-4 py-2 bg-gray-300 dark:bg-zinc-700
+             text-zinc-800 dark:text-white rounded-lg hover:bg-gray-400
+              dark:hover:bg-zinc-600 transition"
           >
             Close
           </button>
