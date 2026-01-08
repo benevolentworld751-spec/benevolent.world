@@ -21,7 +21,7 @@ connectDB();
 app.use(
   cors({
     origin: [
-      "https://benevolent-world.vercel.app", // frontend
+      "https://www.benevolent.world", // frontend
       "http://localhost:5173"               // local dev
     ],
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
