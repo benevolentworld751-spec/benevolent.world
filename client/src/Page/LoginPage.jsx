@@ -1,4 +1,4 @@
-import  { useState } from "react";
+import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 import {
@@ -8,14 +8,17 @@ import {
 } from "../redux/user/userSlice.js";
 import { useDispatch, useSelector } from "react-redux";
 import loginImage from "../assets/login.png";
+import GoogleLoginComp from "../components/GoogleLoginComp";
+
 const API_URL =
   import.meta.env.MODE === "development"
     ? "http://localhost:5000"
     : import.meta.env.VITE_SERVER_URL;
+
 const LoginPage = () => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
-  const { loading, } = useSelector((state) => state.user);
+  const { loading } = useSelector((state) => state.user);
   const [formData, setFormData] = useState({
     email: "",
     password: "",
@@ -100,6 +103,9 @@ const LoginPage = () => {
                   <Link to="/signup">Signup</Link>
                 </span>
               </p>
+              <div className="my-4 text-center text-gray-500">OR</div>
+
+              <GoogleLoginComp />
             </form>
           </div>
         </div>

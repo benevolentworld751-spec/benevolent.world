@@ -58,8 +58,7 @@ export const updateUserPassword = async (req, res) => {
     if (req.user.id !== req.params.id) {
       return res.status(401).send({
         success: false,
-        message:
-          "You can only update your own account password please login again!",
+        message: "You can only update your own password!",
       });
     }
 
@@ -72,29 +71,35 @@ export const updateUserPassword = async (req, res) => {
       });
     }
 
-    const oldPassword = req.body.oldpassword;
-    const newPassword = req.body.newpassword;
-
-    const validPassword = bcryptjs.compareSync(oldPassword, validUser.password);
-    if (!validPassword) {
-      return res.status(200).send({
+    // 🚫 Block Google users
+    if (validUser.authProvider === "google") {
+      return res.status(400).send({
         success: false,
-        message: "Invalid password",
+        message: "Google users cannot change password",
       });
     }
 
-    const updatedHashedPassword = bcryptjs.hashSync(newPassword, 10);
-    const updatedPassword = await User.findByIdAndUpdate(
-      req.params.id,
-      {
-        $set: {
-          password: updatedHashedPassword,
-        },
-      },
-      { new: true }
+    const { oldpassword, newpassword } = req.body;
+
+    const validPassword = bcryptjs.compareSync(
+      oldpassword,
+      validUser.password
     );
 
-    return res.status(201).send({
+    if (!validPassword) {
+      return res.status(200).send({
+        success: false,
+        message: "Invalid old password",
+      });
+    }
+
+    const updatedHashedPassword = bcryptjs.hashSync(newpassword, 10);
+
+    await User.findByIdAndUpdate(req.params.id, {
+      $set: { password: updatedHashedPassword },
+    });
+
+    res.status(201).send({
       success: true,
       message: "Password Updated Successfully",
     });
@@ -102,6 +107,7 @@ export const updateUserPassword = async (req, res) => {
     console.log(error);
   }
 };
+
 
 //delete user
 export const deleteUserAccount = async (req, res, next) => {
@@ -112,7 +118,10 @@ export const deleteUserAccount = async (req, res, next) => {
     });
   try {
     await User.findByIdAndDelete(req.params.id);
-    res.clearCookie("access_token"); //clear cookie before sending json
+    res.clearCookie("access_token", {
+      secure: process.env.NODE_ENV_CUSTOM === "production",
+      sameSite: process.env.NODE_ENV_CUSTOM === "production" ? "none" : "lax",
+    }); //clear cookie before sending json
     res.status(200).send({
       success: true,
       message: "User account has been deleted!",

@@ -21,14 +21,19 @@ connectDB();
 app.use(
   cors({
     origin: [
-      "https://www.benevolent.world", // frontend
-      "http://localhost:5173"               // local dev
+      "https://www.benevolent.world",
+      "http://localhost:5173",
     ],
-    methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
-    allowedHeaders: ["Content-Type", "Authorization"],
+    methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
+    allowedHeaders: [
+      "Content-Type",
+      "Authorization",
+      "X-Requested-With",
+    ],
     credentials: true,
   })
 );
+
 
 app.use(express.json());
 app.use(cookieParser());
