@@ -11,7 +11,7 @@ const packages = [
     title: "Maldives Getaway",
     location: "Maldives",
     duration: "5 Days / 4 Nights",
-    price: 89999,
+    price: 189999,
     description:
       "Experience paradise with crystal-clear waters and luxurious villas.",
     image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
@@ -21,7 +21,7 @@ const packages = [
     title: "Swiss Alps Adventure",
     location: "Switzerland",
     duration: "7 Days / 6 Nights",
-    price: 129999,
+    price: 329999,
     description:
       "Breathtaking views, cozy chalets, and mountain adventures await you.",
     image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
@@ -31,7 +31,7 @@ const packages = [
     title: "Dubai Luxury Tour",
     location: "Dubai, UAE",
     duration: "4 Days / 3 Nights",
-    price: 75999,
+    price: 175999,
     description: "Luxury shopping, desert safari, and stunning skyscrapers.",
     image: "https://images.alphacoders.com/153/thumb-1920-153011.jpg",
   },
@@ -40,7 +40,7 @@ const packages = [
     title: "Bali Cultural Escape",
     location: "Bali, Indonesia",
     duration: "6 Days / 5 Nights",
-    price: 67999,
+    price: 99999,
     description:
       "Immerse yourself in the culture, temples, and tropical beaches of Bali.",
     image:
@@ -51,7 +51,7 @@ const packages = [
     title: "Kashmir Luxury Tour",
     location: "Kashmir, India",
     duration: "4 Days / 3 Nights",
-    price: 16999,
+    price: 36999,
     description:
       "Snowy mountains, houseboats, and the serenity of Dal Lake await you.",
     image: "https://in.musafir.com/uploads/5_4_d115f28046.webp",
@@ -61,7 +61,7 @@ const packages = [
     title: "Manali Tour",
     location: "Himachal Pradesh, India",
     duration: "6 Days / 5 Nights",
-    price: 9999,
+    price: 19999,
     description:
       "Enjoy the scenic valleys, waterfalls, and adventure sports of Manali.",
     image:
