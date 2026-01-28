@@ -1,6 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom"; // ✅ import this
 import axios from "axios";
-import { useState } from "react";
+import { useState} from "react";
 import "react-toastify/dist/ReactToastify.css";
 import Navbar from "./components/Navbar";
 // import Hero from "./components/Hero";
@@ -45,6 +45,9 @@ function App() {
   const [aiReply, setAIReply] = useState("");
   const [loading, setLoading] = useState(false);
  // const [defaultPrompt, setDefaultPrompt] = useState("");
+
+
+
   const handleAsk = async (question) => {
     setLoading(true);
     try {

@@ -6,7 +6,8 @@ const API_URL =
     ? "http://localhost:5000"
     : import.meta.env.VITE_SERVER_URL;
 const Payments = () => {
-  //const { currentUser } = useSelector((state) => state.user);
+  const { currentUser } = useSelector((state) => state.user);
+  
   const [allBookings, setAllBookings] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(false);

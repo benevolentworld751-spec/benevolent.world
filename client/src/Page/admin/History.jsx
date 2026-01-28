@@ -2,11 +2,13 @@ import  { useEffect, useState } from "react";
 import { useSelector } from "react-redux";
 import { Link } from "react-router-dom";
 import { toast } from "react-toastify";
+
 const API_URL =
   import.meta.env.MODE === "development"
     ? "http://localhost:5000"
     : import.meta.env.VITE_SERVER_URL;
-const History = () => {
+
+  const History = () => {
   const { currentUser } = useSelector((state) => state.user);
   const [allBookings, setAllBookings] = useState([]);
   const [loading, setLoading] = useState(false);

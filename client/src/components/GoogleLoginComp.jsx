@@ -16,7 +16,6 @@ const GoogleLoginComp = () => {
   const handleGoogleSuccess = async (credentialResponse) => {
     try {
       dispatch(loginStart());
-
       const res = await fetch(`${API_URL}/api/auth/google`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },

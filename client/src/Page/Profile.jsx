@@ -1,6 +1,6 @@
-import  { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import {  useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import {
   //  updateUserStart,
   //  updateUserSuccess,
@@ -26,7 +26,7 @@ const Profile = () => {
   const navigate = useNavigate();
   const dispatch = useDispatch();
 
-  const { currentUser,} = useSelector((state) => state.user);
+  const { currentUser } = useSelector((state) => state.user);
   const [activePanelId, setActivePanelId] = useState(1);
   const [, setFormData] = useState({
     username: "",
@@ -51,7 +51,10 @@ const Profile = () => {
   const handleLogout = async () => {
     try {
       dispatch(logOutStart());
-      const res = await fetch(`${API_URL}/api/auth/logout`);
+      const res = await fetch(`${API_URL}/api/auth/logout`, {
+        credentials: "include",
+      });
+
       const data = await res.json();
       if (data?.success !== true) {
         dispatch(logOutFailure(data?.message));
@@ -73,9 +76,12 @@ const Profile = () => {
     if (CONFIRM) {
       try {
         dispatch(deleteUserAccountStart());
-        const res = await fetch(`${API_URL}/api/user/delete/${currentUser._id}`, {
-          method: "DELETE",
-        });
+        const res = await fetch(
+          `${API_URL}/api/user/delete/${currentUser._id}`,
+          {
+            method: "DELETE",
+          }
+        );
         const data = await res.json();
         if (data?.success === false) {
           dispatch(deleteUserAccountFailure(data?.message));
@@ -84,7 +90,9 @@ const Profile = () => {
         }
         dispatch(deleteUserAccountSuccess());
         toast.success(data?.message);
-      } catch  {''}
+      } catch {
+        ("");
+      }
     }
   };
 
@@ -99,9 +107,9 @@ const Profile = () => {
               <div className="w-full flex flex-col items-center relative">
                 <img
                   src={
-                    currentUser.avatar
-                      ? `${API_URL}/images/${currentUser.avatar}`
-                      : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTueIx2Jkawe7r91I50VfVAZLS60yx8RjiSfQ&s"
+                    currentUser.avatar?.startsWith("http")
+                      ? currentUser.avatar
+                      : `${API_URL}/images/${currentUser.avatar}`
                   }
                   alt="Profile photo"
                   className="w-36 h-36  rounded-full object-cover"

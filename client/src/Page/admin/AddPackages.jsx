@@ -2,10 +2,12 @@ import { useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { toast } from "react-toastify";
 import axios from "axios";
+
 const API_URL =
   import.meta.env.MODE === "development"
     ? "http://localhost:5000"
     : import.meta.env.VITE_SERVER_URL;
+
 const AddPackages = () => {
   const [formData, setFormData] = useState({
     packageName: "",
@@ -227,6 +229,7 @@ const AddPackages = () => {
                   <option>Select</option>
                   <option>Flight</option>
                   <option>Car</option>
+                  <option>Bus</option>
                   <option>Boat</option>
                   <option>Other</option>
                 </select>

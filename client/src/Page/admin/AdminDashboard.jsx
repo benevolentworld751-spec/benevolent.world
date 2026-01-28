@@ -33,11 +33,13 @@ import Payment from "./Payment";
 import RatingsReviews from "./RatingsReviews";
 import History from "./History";
 import { toast } from "react-toastify";
+
 const API_URL =
   import.meta.env.MODE === "development"
     ? "http://localhost:5000"
     : import.meta.env.VITE_SERVER_URL;
-const AdminDashboard = () => {
+
+    const AdminDashboard = () => {
   const navigate = useNavigate();
   const dispatch = useDispatch();
   // const fileRef = useRef(null);

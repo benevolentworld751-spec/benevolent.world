@@ -11,10 +11,12 @@ import {
 import { toast } from "react-toastify";
 import axios from "axios";
 import { FiUpload } from "react-icons/fi";
+
 const API_URL =
   import.meta.env.MODE === "development"
     ? "http://localhost:5000"
     : import.meta.env.VITE_SERVER_URL;
+
 const AdminUpdateProfile = () => {
   const { currentUser, loading,} = useSelector((state) => state.user);
   const dispatch = useDispatch();

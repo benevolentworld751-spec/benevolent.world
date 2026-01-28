@@ -1,6 +1,7 @@
 import  { useEffect, useState } from "react";
 import { FaTrash } from "react-icons/fa";
 import { toast } from "react-toastify";
+
 const API_URL =
   import.meta.env.MODE === "development"
     ? "http://localhost:5000"

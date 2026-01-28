@@ -175,6 +175,18 @@ export const googleAuthController = async (req, res) => {
   }
 };
 
+
+export const getCurrentUser = async (req, res) => {
+  if (!req.user) {
+    return res.status(401).json({ success: false });
+  }
+
+  res.status(200).json({
+    success: true,
+    user: req.user,
+  });
+};
+
 // logout controller (UNCHANGED)
 export const logOutController = (req, res) => {
   try {
