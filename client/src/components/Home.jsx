@@ -11,6 +11,7 @@ const Home = () => {
     <>
      <Hero />
      <PackagesPage />
+     <International_pack />
      <BlogPage />
      <AboutPage />
      <NewsLetter />
