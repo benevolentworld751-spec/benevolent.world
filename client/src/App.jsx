@@ -38,6 +38,9 @@ import Package from "./Page/Package";
 import { FaRobot } from "react-icons/fa";
 import AskAIModal from "./components/AskAIModal";
 import Booking from "./Page/user/Booking";
+import InternationalPack from "./components/InternationalPack";
+import CountryPackagesPage from "./Page/CountryPackagesPage";
+import PackageDetailPage from "./components/PackageDetailPage";
 
 function App() {
 
@@ -122,6 +125,9 @@ function App() {
           <Route path="/car-package" element={<CarPackagePage />} />
           <Route path="/car-book" element={<BookCar />} />
           <Route path="*" element={<NotFound />} />
+             <Route path="/international-pack" element={<InternationalPack />} />
+          <Route path="/packages/:country" element={<CountryPackagesPage />} />
+          <Route path="/packages/detail/:slug" element={<PackageDetailPage />} />
 
       </Routes>
     </Router>
