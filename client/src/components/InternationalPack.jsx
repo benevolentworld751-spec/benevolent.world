@@ -94,12 +94,21 @@ const InternationalPack = () => {
     <div className="bg-gray-100 min-h-screen py-16">
       <div className="container mx-auto px-6">
         <motion.h1
-          className="text-4xl font-bold text-center text-gray-800 mb-10"
+          className="text-7xl font-bold text-center text-gray-800 mb-10"
           initial={{ opacity: 0, y: -40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
           International Travel Packages
+        </motion.h1>
+
+          <motion.h1
+          className="text-4xl font-bold text-center text-gray-800 mb-10"
+          initial={{ opacity: 0, y: -40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+        >
+          Caucasus Mountain Travel Packages
         </motion.h1>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
