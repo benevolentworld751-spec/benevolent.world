@@ -5,13 +5,14 @@ import Footer from "../components/Footer";
 import BlogPage from "../Page/BlogPage";
 import Hero from "../components/Hero";
 import PackagesPage from "../Page/PackagePage";
+import InternationalPack from "../Page/InternationalPack";
 
 const Home = () => {
   return (
     <>
      <Hero />
      <PackagesPage />
-     <International_pack />
+     <InternationalPack />
      <BlogPage />
      <AboutPage />
      <NewsLetter />
