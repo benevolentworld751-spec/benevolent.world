@@ -5,7 +5,7 @@ import Footer from "../components/Footer";
 import BlogPage from "../Page/BlogPage";
 import Hero from "../components/Hero";
 import PackagesPage from "../Page/PackagePage";
-import InternationalPack from "../Page/InternationalPack";
+import InternationalPack from "./InternationalPack";
 
 const Home = () => {
   return (
