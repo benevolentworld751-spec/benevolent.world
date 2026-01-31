@@ -1,6 +1,6 @@
 import { useParams } from "react-router-dom";
 import { useState } from "react";
-import { packageImages } from "../datas/packageImage";
+import { packageImages } from "../datas/packageImages";
 import PDFModal from "../components/PDFModal";
 
 const CountryPackagesPage = () => {
