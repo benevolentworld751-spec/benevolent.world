@@ -9,32 +9,32 @@ import Package from "./PackageLink";
 const packages = [
   {
     id: 1,
-    title: "Maldives Getaway",
-    location: "Maldives",
+    title: "Manali Getaway",
+    location: "Manali, India",
     duration: "5 Days / 4 Nights",
-    price: 89999,
+    price: 29999,
     description:
       "Experience paradise with crystal-clear waters and luxurious villas.",
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    image: "https://lifelinetourism.in/wp-content/uploads/2022/05/manali-holiday-package.jpg",
   },
   {
     id: 2,
-    title: "Swiss Alps Adventure",
-    location: "Switzerland",
+    title: "Kashmir Adventure",
+    location: "Kashmir, India",
     duration: "7 Days / 6 Nights",
-    price: 129999,
+    price: 39599,
     description:
       "Breathtaking views, cozy chalets, and mountain adventures await you.",
-    image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+    image: "https://charzanholidays.com/wp-content/uploads/2024/07/blog-experience-shikara-ride-in-dal-lake-1637909418.jpg",
   },
   {
     id: 3,
-    title: "Dubai Luxury Tour",
-    location: "Dubai, UAE",
+    title: "Goa Beach Retreat",
+    location: "Goa, India",
     duration: "4 Days / 3 Nights",
-    price: 75999,
+    price: 17999,
     description: "Luxury shopping, desert safari, and stunning skyscrapers.",
-    image: "https://images.alphacoders.com/153/thumb-1920-153011.jpg",
+    image: "https://assets.cntraveller.in/photos/65169715f1f1534fc4e0f24d/4:3/w_1640,h_1230,c_limit/W%20Goa.jpg",
   },
   
 ];
