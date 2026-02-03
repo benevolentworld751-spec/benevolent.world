@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom"; 
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { useState } from "react";
 import Navbar from "./components/Navbar";
 import ScrollToTop from "./components/ScrollToTop";
@@ -11,16 +11,13 @@ import SignupPage from "./Page/SignupPage";
 import LoginPage from "./Page/LoginPage";
 import PackagesPage from "./Page/PackagePage";
 import VisaApply from "./components/VisaApply";
-import FlightApplyPage from "./components/FlightApply";
 import VisaPage from "./Page/VisaPage";
 import FlightPage from "./Page/FlightPage";
 import HolidayPage from "./Page/HolidayPage";
-import BookHolidayPage from "./Page/BookHolidayPage";
 import CarPackagePage from "./Page/CarPackagePage";
 import InternationalPack from "./components/InternationalPack";
 import PackageDetailPage from "./components/PackageDetailPage";
 import CountryPackagesPage from "./Page/CountryPackagesPage";
-import BookCar from "./components/BookCar";
 import NotFound from "./components/NotFound";
 import AdminDashboard from "./Page/admin/AdminDashboard";
 import RoleSelectionCard from "./components/RoleSelectionCard";
@@ -33,36 +30,206 @@ import Booking from "./Page/user/Booking";
 import Contacts from "./components/Contacts";
 import { FaRobot } from "react-icons/fa";
 import AskAIModal from "./components/AskAIModal";
-import axios from "axios";
 import "react-toastify/dist/ReactToastify.css";
 import "./App.css";
 
+// ---------------------------------------------
+// CHATBOT LOGIC (No API Key Required)
+// ---------------------------------------------
+const generateResponse = (question) => {
+  const q = question.toLowerCase();
+
+  // --------------------
+  // GREETINGS
+  // --------------------
+  if (q.match(/\b(hi|hello|hey|namaste)\b/)) {
+    return "👋 Hello! Welcome to Benevolent World Travel. How can I assist you today?";
+  }
+
+  // --------------------
+  // THANK YOU / BYE
+  // --------------------
+  if (q.includes("thank")) {
+    return "You're most welcome 😊 Let me know if you need anything else!";
+  }
+
+  if (q.match(/\b(bye|goodbye|exit)\b/)) {
+    return "👋 Safe travels! Hope to see you again soon.";
+  }
+
+  // --------------------
+  // VISA
+  // --------------------
+  if (q.includes("visa")) {
+    if (q.includes("documents")) {
+      return "📄 Visa documents usually include passport, photos, bank statement, itinerary & hotel details. Exact requirements depend on the country.";
+    }
+    if (q.includes("processing")) {
+      return "⏳ Visa processing time depends on the country. On average it takes 7–15 working days.";
+    }
+    return "🛂 We provide visa assistance for multiple countries. Please visit the Visa section or contact our team for exact requirements.";
+  }
+
+  // --------------------
+  // PACKAGES / TOURS
+  // --------------------
+  if (q.includes("package") || q.includes("tour")) {
+    if (q.includes("honeymoon")) {
+      return "💑 Yes! We offer special honeymoon packages with romantic stays, candlelight dinners & sightseeing.";
+    }
+    if (q.includes("family")) {
+      return "👨‍👩‍👧‍👦 We have family-friendly packages with comfortable hotels and kid-friendly activities.";
+    }
+    if (q.includes("group")) {
+      return "🧳 Group tour packages are available with special discounts. Ideal for friends & corporate trips.";
+    }
+    return "🌍 We offer domestic & international holiday packages. Explore the Packages page to find the perfect trip.";
+  }
+
+  // --------------------
+  // COUNTRY SPECIFIC
+  // --------------------
+  if (q.includes("dubai")) {
+    return "🇦🇪 Dubai packages include city tour, desert safari, Burj Khalifa & shopping experiences.";
+  }
+  if (q.includes("thailand")) {
+    return "🇹🇭 Thailand packages include Phuket, Krabi & Bangkok with island tours and nightlife.";
+  }
+  if (q.includes("georgia")) {
+    return "🇬🇪 Georgia tours include Tbilisi, Kazbegi & wine regions with stunning mountain views.";
+  }
+
+  // --------------------
+  // FLIGHTS
+  // --------------------
+  if (q.includes("flight") || q.includes("ticket")) {
+    if (q.includes("cheap")) {
+      return "✈️ We always try to find the best and cheapest flight fares based on your travel dates.";
+    }
+    return "✈️ Yes, we assist with domestic & international flight bookings. Visit the Flights section.";
+  }
+
+  // --------------------
+  // PRICE / COST
+  // --------------------
+  if (q.includes("price") || q.includes("cost") || q.includes("budget")) {
+    return "💰 Package prices depend on destination, hotel category & season. Please check package details for exact pricing.";
+  }
+
+  // --------------------
+  // BEST TIME / DURATION
+  // --------------------
+  if (q.includes("best time")) {
+    return "📅 The best time to travel depends on the destination. Tell me which country you’re planning to visit.";
+  }
+
+  if (q.includes("days") || q.includes("duration")) {
+    return "⏱️ Most international tours range from 5 to 10 days. Custom durations are also available.";
+  }
+
+  // --------------------
+  // HOTEL
+  // --------------------
+  if (q.includes("hotel")) {
+    return "🏨 We provide 3★, 4★ & 5★ hotel options depending on your package and budget.";
+  }
+
+  // --------------------
+  // CAR / CAB
+  // --------------------
+  if (q.includes("car") || q.includes("cab")) {
+    return "🚗 Yes, car rental & sightseeing cabs are available in most destinations.";
+  }
+
+  // --------------------
+  // BOOKING
+  // --------------------
+  if (q.includes("book") || q.includes("booking")) {
+    return "📝 You can book directly from our website or contact our team for assisted booking.";
+  }
+
+  // --------------------
+  // PAYMENT
+  // --------------------
+  if (q.includes("payment") || q.includes("pay")) {
+    return "💳 We accept UPI, bank transfer & other secure payment methods.";
+  }
+
+  // --------------------
+  // CANCELLATION / REFUND
+  // --------------------
+  if (q.includes("cancel") || q.includes("refund")) {
+    return "❗ Cancellation & refund policies vary by package and airline. Please contact support for exact terms.";
+  }
+
+  // --------------------
+  // OFFERS
+  // --------------------
+  if (q.includes("offer") || q.includes("discount")) {
+    return "🎉 Seasonal offers are available! Check our homepage or contact us for current deals.";
+  }
+
+  // --------------------
+  // CONTACT
+  // --------------------
+  if (q.includes("contact") || q.includes("phone") || q.includes("email")) {
+    return "📞 Call us at +91 9871047857 or email support@benevolentworld.com for quick assistance.";
+  }
+   
+  if (q.includes("contact") || q.includes("phone") || q.includes("whatsapp")) {
+  return {
+    type: "contact",
+    text: "📞 You can reach us instantly using WhatsApp or call us directly.",
+    phone: "9871047857",
+    mapLink: "https://maps.google.com/?q=Benevolent+World+Travel+Dwarka+Delhi"
+  };
+}
+
+  // --------------------
+  // FALLBACK
+  // --------------------
+  return "🤔 I’m not sure about that yet. Please rephrase your question or contact our support team for help.";
+};
+
 function App() {
   const [showModal, setShowModal] = useState(false);
-  const [aiReply, setAIReply] = useState("");
+
+  const [messages, setMessages] = useState([]);
+
   const [loading, setLoading] = useState(false);
 
-  const handleAsk = async (question) => {
-    setLoading(true);
-    try {
-      const res = await axios({
-        url: `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${import.meta.env.VITE_GEMINI_API_KEY}`,
-        method: "post",
-        data: { contents: [{ parts: [{ text: question }] }] },
-      });
-      const response = res.data.candidates?.[0]?.content?.parts?.[0]?.text;
-      setAIReply(response || "No answer from AI.");
-    } catch (error) {
-      console.log(error);
-      setAIReply("Something went wrong!");
-    } finally {
-      setLoading(false);
+  const handleAsk = (question) => {
+  setLoading(true);
+
+  setMessages(prev => [...prev, { role: "user", text: question }]);
+
+  setTimeout(() => {
+    const response = generateResponse(question);
+
+    if (typeof response === "string") {
+      setMessages(prev => [...prev, { role: "bot", text: response }]);
+    } else {
+      setMessages(prev => [
+        ...prev,
+        {
+          role: "bot",
+          text: response.text,
+          action: response,
+        },
+        {
+          role: "bot",
+          text: "💬 Would you like to chat with us on WhatsApp?",
+        }
+      ]);
     }
-  };
+
+    setLoading(false);
+  }, 800);
+};
+
 
   return (
     <>
-      {/* ✅ ADDED FUTURE FLAGS HERE TO SILENCE WARNINGS */}
       <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
         <Navbar />
         <ScrollToTop />
@@ -82,16 +249,16 @@ function App() {
           <Route path="/visa-package" element={<VisaPage />} />
           <Route path="/air-package" element={<FlightPage />} />
           <Route path="/holiday" element={<HolidayPage />} />
-          <Route path="/book-holiday" element={<BookHolidayPage />} />
-          <Route path="/book-flight" element={<FlightApplyPage />} />
           <Route path="/visa-apply" element={<VisaApply />} />
           <Route path="/contact" element={<Contacts />} />
           <Route path="/car-package" element={<CarPackagePage />} />
-          <Route path="/car-book" element={<BookCar />} />
-         
+
           <Route path="/international-pack" element={<InternationalPack />} />
           <Route path="/packages/:country" element={<CountryPackagesPage />} />
-          <Route path="/packages/detail/:slug" element={<PackageDetailPage />} />
+          <Route
+            path="/packages/detail/:slug"
+            element={<PackageDetailPage />}
+          />
 
           {/* User Protected Routes */}
           <Route element={<PrivateRoute />}>
@@ -102,7 +269,10 @@ function App() {
           {/* Admin Protected Routes */}
           <Route element={<AdminRoute />}>
             <Route path="/profile/admin" element={<AdminDashboard />} />
-            <Route path="/profile/admin/update-package/:id" element={<UpdatePackage />} />
+            <Route
+              path="/profile/admin/update-package/:id"
+              element={<UpdatePackage />}
+            />
           </Route>
 
           <Route path="*" element={<NotFound />} />
@@ -111,16 +281,16 @@ function App() {
 
       <button
         onClick={() => setShowModal(true)}
-        className="fixed bottom-6 right-6 z-50 p-3 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-xl animate-bounce"
+        className="fixed bottom-6 right-6 z-50 p-4 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-2xl animate-bounce transition-all hover:scale-110"
       >
-        <FaRobot size={24} />
+        <FaRobot size={28} />
       </button>
 
       <AskAIModal
         isOpen={showModal}
         onClose={() => setShowModal(false)}
         onAsk={handleAsk}
-        reply={aiReply}
+        messages={messages}
         loading={loading}
       />
     </>
