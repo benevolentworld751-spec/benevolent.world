@@ -55,9 +55,11 @@ const PORT = process.env.PORT || 5000;
 if (process.env.NODE_ENV_CUSTOM === "production") {
   app.use(express.static(path.join(__dirname, "client/dist")));
 
-  app.get("/*", (req, res) => {
-    res.sendFile(path.join(__dirname, "client", "dist", "index.html"));
-  });
+  // SPA fallback (Express 5 compatible)
+app.get(/^(?!\/api).*/, (req, res) => {
+  res.sendFile(path.join(__dirname, "client", "dist", "index.html"));
+});
+
 } else {
   app.get("/", (req, res) => {
     res.send("Welcome to travel and tourism app");
