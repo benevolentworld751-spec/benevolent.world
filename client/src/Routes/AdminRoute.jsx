@@ -1,32 +1,47 @@
 import { useEffect, useState } from "react";
-import { useSelector } from "react-redux";
-import { Outlet} from "react-router-dom";
+import { Outlet, Navigate } from "react-router-dom";
 import Spinner from "../components/Spinner";
 
-
+const API_URL =
+  import.meta.env.MODE === "production"
+    ? import.meta.env.VITE_SERVER_URL
+    : "http://localhost:5000";
 
 const AdminRoute = () => {
-  const { currentUser } = useSelector((state) => state.user);
-  const [ok, setOk] = useState(false);
-
-  const authCheck = async () => {
-    const res = await fetch("/api/user/admin-auth", {
-      method: "GET",
-      headers: {
-        Accept: "application/json",
-        "Content-Type": "application/json",
-      },
-    });
-    const data = await res.json();
-    if (data.check) setOk(true);
-    else setOk(false);
-  };
+  const [ok, setOk] = useState(null);
 
   useEffect(() => {
-    if (currentUser !== null) authCheck();
-  }, [currentUser]);
+    let mounted = true;
 
-  return ok ? <Outlet /> : <Spinner />;
-}
+    const authCheck = async () => {
+      try {
+        const res = await fetch(`${API_URL}/api/user/admin-auth`, {
+          credentials: "include",
+        });
+
+        if (!mounted) return;
+
+        if (res.ok) {
+          setOk(true);
+        } else {
+          setOk(false);
+        }
+      } catch (err) {
+        console.error(err);
+        if (mounted) setOk(false);
+      }
+    };
+
+    authCheck();
+
+    return () => {
+      mounted = false;
+    };
+  }, []);
+
+  if (ok === null) return <Spinner />; // still verifying
+
+  return ok ? <Outlet /> : <Navigate to="/login" replace />;
+};
 
 export default AdminRoute;

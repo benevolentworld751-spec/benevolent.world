@@ -1,31 +1,49 @@
 import { useEffect, useState } from "react";
-import { useSelector } from "react-redux";
-import { Outlet } from "react-router-dom";
+import { Outlet, Navigate } from "react-router-dom";
 import Spinner from "../components/Spinner";
 
-const PrivateRoute = () => {
-  const { currentUser } = useSelector((state) => state.user);
-  const [ok, setOk] = useState(false);
+const API_URL =
+  import.meta.env.MODE === "production"
+    ? import.meta.env.VITE_SERVER_URL
+    : "http://localhost:5000";
 
-  const authCheck = async () => {
-    const res = await fetch("/api/user/user-auth", {
-      method: "GET",
-      headers: {
-        Accept: "application/json",
-        "Content-Type": "application/json",
-      },
-      credentials: "include",
-    });
-    const data = await res.json();
-    if (data.check) setOk(true);
-    else setOk(false);
-  };
+const PrivateRoute = () => {
+  const [ok, setOk] = useState(null);
 
   useEffect(() => {
-    if (currentUser !== null) authCheck();
-  }, [currentUser]);
+    let mounted = true;
 
-  return ok ? <Outlet /> : <Spinner />;
-}
+    const authCheck = async () => {
+      try {
+        const res = await fetch(`${API_URL}/api/user/user-auth`, {
+          credentials: "include", // send cookie to backend
+        });
+
+        if (!mounted) return;
+
+        if (res.ok) {
+          setOk(true);
+        } else {
+          setOk(false);
+        }
+      } catch (err) {
+        console.error(err);
+        if (mounted) setOk(false);
+      }
+    };
+
+    authCheck();
+
+    return () => {
+      mounted = false;
+    };
+  }, []);
+
+  // Show spinner while auth is being verified
+  if (ok === null) return <Spinner />;
+
+  // If authenticated, render nested routes; otherwise redirect to login
+  return ok ? <Outlet /> : <Navigate to="/login" replace />;
+};
 
 export default PrivateRoute;
