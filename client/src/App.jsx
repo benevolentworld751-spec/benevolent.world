@@ -14,7 +14,7 @@ import VisaApply from "./components/VisaApply";
 import VisaPage from "./Page/VisaPage";
 import FlightPage from "./Page/FlightPage";
 import HolidayPage from "./Page/HolidayPage";
-import CarPackage from "./Page/CarPackage";
+import CarPackage from "./components/CarPackage";
 import InternationalPack from "./components/InternationalPack";
 import PackageDetailPage from "./components/PackageDetailPage";
 import CountryPackagesPage from "./Page/CountryPackagesPage";
