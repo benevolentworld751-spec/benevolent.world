@@ -20,7 +20,7 @@ const payment = async (number, cvc, exp_month, exp_year, amount) => {
       currency: "pkr", // always lowercase
       payment_method: paymentMethod.id,
       confirm: true,
-      return_url: "http://localhost:5173", // for redirect-based payments
+      return_url: "https://www.benevolent.world", // for redirect-based payments
     });
 
     return paymentIntent;
