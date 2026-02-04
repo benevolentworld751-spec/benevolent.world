@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import Package from "./PackageLink";
+import { FaWhatsapp, FaPhoneAlt, FaMapMarkerAlt } from "react-icons/fa";
+import Package from "../Page/PackageLink";
 
 const carPackages = [
   {
