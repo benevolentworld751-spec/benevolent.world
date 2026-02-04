@@ -22,14 +22,14 @@ app.use(
   cors({
     origin: [
       "https://www.benevolent.world",
+      "https://benevolent.world",
       "http://localhost:5173",
+      "http://localhost:5000",
+      "http://localhost:3000",
+      "http://localhost:8080"
     ],
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
-    allowedHeaders: [
-      "Content-Type",
-      "Authorization",
-      "X-Requested-With",
-    ],
+    allowedHeaders: ["Content-Type", "Authorization", "X-Requested-With"],
     credentials: true,
   })
 );
@@ -52,11 +52,14 @@ app.use("/api/payment", paymentRoutes);
 const PORT = process.env.PORT || 5000;
 
 // 🚀 PRODUCTION MODE (Render)
-if (process.env.NODE_ENV_CUSTOM === "production") {
+if (
+  process.env.NODE_ENV_CUSTOM === "production"
+) {
   app.use(express.static(path.join(__dirname, "/client/dist")));
 
   // ❗ Express 5 fix → "*" breaks; must use "/*"
-  app.get("/*", (req, res) => {
+  // ✅ Fix: Use "*" for wildcard (matches everything)
+  app.get("*", (req, res) => {
     res.sendFile(path.join(__dirname, "client", "dist", "index.html"));
   });
 } else {
