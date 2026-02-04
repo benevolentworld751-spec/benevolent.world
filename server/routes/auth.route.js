@@ -17,9 +17,8 @@ router.post("/login", loginController);
 // google login
 router.post("/google", googleAuthController); // ✅ NEW
 
-router.get("/me", verifyToken, getCurrentUser);
-
 // logout
 router.get("/logout", logOutController);
 
 export default router;
+
