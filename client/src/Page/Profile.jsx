@@ -2,9 +2,6 @@ import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import {
-  //  updateUserStart,
-  //  updateUserSuccess,
-  //  updateUserFailure,
   logOutStart,
   logOutSuccess,
   logOutFailure,
@@ -17,44 +14,43 @@ import MyBookings from "../Page/user/MyBooking";
 import UpdateProfile from "../Page/user/UpdateProfile";
 import MyHistory from "../Page/user/MyHistory";
 import { toast } from "react-toastify";
+
+// Define API URL
 const API_URL =
   import.meta.env.MODE === "development"
-    ? "http://localhost:5000"
-    : import.meta.env.VITE_SERVER_URL;
+    ? import.meta.env.VITE_SERVER_URL
+    : "http://localhost:5000";
 
 const Profile = () => {
   const navigate = useNavigate();
   const dispatch = useDispatch();
-
   const { currentUser } = useSelector((state) => state.user);
   const [activePanelId, setActivePanelId] = useState(1);
-  const [, setFormData] = useState({
-    username: "",
-    email: "",
-    address: "",
-    phone: "",
-    avatar: "",
-  });
 
+  // Redirect if not logged in
   useEffect(() => {
-    if (currentUser !== null) {
-      setFormData({
-        username: currentUser.username,
-        email: currentUser.email,
-        address: currentUser.address,
-        phone: currentUser.phone,
-        avatar: currentUser.avatar,
-      });
+    if (!currentUser) {
+      navigate("/login");
     }
-  }, [currentUser]);
+  }, [currentUser, navigate]);
+
+  // ✅ Helper for Profile Image (Matches Navbar Logic)
+  const getProfileImage = () => {
+    if (!currentUser?.avatar) {
+      return "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTueIx2Jkawe7r91I50VfVAZLS60yx8RjiSfQ&s";
+    }
+    // If it starts with http (Google/Firebase), use it as is
+    if (currentUser.avatar.startsWith("http")) {
+      return currentUser.avatar;
+    }
+    // Otherwise, append backend URL
+    return `${API_URL}/images/${currentUser.avatar}`;
+  };
 
   const handleLogout = async () => {
     try {
       dispatch(logOutStart());
-      const res = await fetch(`${API_URL}/api/auth/logout`, {
-        credentials: "include",
-      });
-
+      const res = await fetch(`${API_URL}/api/auth/logout`);
       const data = await res.json();
       if (data?.success !== true) {
         dispatch(logOutFailure(data?.message));
@@ -70,18 +66,13 @@ const Profile = () => {
 
   const handleDeleteAccount = async (e) => {
     e.preventDefault();
-    const CONFIRM = confirm(
-      "Are you sure ? the account will be permenantly deleted!"
-    );
+    const CONFIRM = confirm("Are you sure? The account will be permanently deleted!");
     if (CONFIRM) {
       try {
         dispatch(deleteUserAccountStart());
-        const res = await fetch(
-          `${API_URL}/api/user/delete/${currentUser._id}`,
-          {
-            method: "DELETE",
-          }
-        );
+        const res = await fetch(`${API_URL}/api/user/delete/${currentUser._id}`, {
+          method: "DELETE",
+        });
         const data = await res.json();
         if (data?.success === false) {
           dispatch(deleteUserAccountFailure(data?.message));
@@ -90,8 +81,9 @@ const Profile = () => {
         }
         dispatch(deleteUserAccountSuccess());
         toast.success(data?.message);
+        navigate("/login");
       } catch {
-        ("");
+        toast.error("Error deleting account");
       }
     }
   };
@@ -106,24 +98,18 @@ const Profile = () => {
               {/* Profile Picture Section */}
               <div className="w-full flex flex-col items-center relative">
                 <img
-                  src={
-                    currentUser.avatar?.startsWith("http")
-                      ? currentUser.avatar
-                      : `${API_URL}/images/${currentUser.avatar}`
-                  }
+                  src={getProfileImage()} // ✅ Uses the helper function
                   alt="Profile photo"
-                  className="w-36 h-36  rounded-full object-cover"
+                  className="w-36 h-36 rounded-full object-cover border-2 border-gray-200"
                 />
               </div>
-              {/* Upload Button */}
 
-              {/* User Info Divider */}
               <p>
                 <span className="font-semibold" style={{ background: "#fff" }}>
                   Logged in user Information
                 </span>
               </p>
-              {/* Edit Profile Button */}
+              
               <div className="w-full flex justify-between px-1">
                 <button
                   onClick={() => setActivePanelId(3)}
@@ -132,7 +118,7 @@ const Profile = () => {
                   Edit Profile
                 </button>
               </div>
-              {/* User Details */}
+
               <div className="w-full flex flex-col gap-3 shadow-2xl rounded-lg p-3 break-all">
                 <p>Name</p>
                 <p className="text-base font-semibold py-2 border border-gray-300 px-3">
@@ -144,17 +130,16 @@ const Profile = () => {
                 </p>
                 <p>Phone</p>
                 <p className="text-base font-semibold py-2 border border-gray-300 px-3">
-                  {currentUser.phone}
+                  {currentUser.phone || "N/A"}
                 </p>
                 <p>Address</p>
                 <p className="text-base font-semibold py-2 border border-gray-300 px-3">
-                  {currentUser.address}
+                  {currentUser.address || "N/A"}
                 </p>
                 <div className="flex items-center justify-between">
-                  {/* Logout and Delete Account Buttons */}
                   <button
                     onClick={handleLogout}
-                    className="px-4 bg-[#6358DC] text-white text-sm  font-semibold flex items-center justify-center my-3 border p-1 rounded-lg hover:text-white"
+                    className="px-4 bg-[#6358DC] text-white text-sm font-semibold flex items-center justify-center my-3 border p-1 rounded-lg hover:text-white"
                   >
                     Logout
                   </button>
@@ -169,49 +154,36 @@ const Profile = () => {
             </div>
           </div>
 
-          {/* Right Panel (Bookings and History Section) */}
+          {/* Right Panel */}
           <div className="w-[75%] max-sm:w-full">
             <div>
               <nav className="w-full border-blue-500 border-b-4 py-2">
                 <div className="w-full flex gap-2">
                   <button
-                    className={
-                      activePanelId === 1
-                        ? "p-1 rounded-t transition-all duration-300 bg-[#6358DC] text-white"
-                        : "p-1 rounded-t transition-all duration-300"
-                    }
-                    id="bookings"
+                    className={`p-1 rounded-t transition-all duration-300 ${activePanelId === 1 ? "bg-[#6358DC] text-white" : ""}`}
                     onClick={() => setActivePanelId(1)}
                   >
                     Bookings
                   </button>
                   <button
-                    className={
-                      activePanelId === 2
-                        ? "p-1 rounded-t transition-all duration-300 bg-[#6358DC] text-white"
-                        : "p-1 rounded-t transition-all duration-300"
-                    }
-                    id="history"
+                    className={`p-1 rounded-t transition-all duration-300 ${activePanelId === 2 ? "bg-[#6358DC] text-white" : ""}`}
                     onClick={() => setActivePanelId(2)}
                   >
                     History
                   </button>
                 </div>
               </nav>
-              {/* Bookings Panel */}
-              <div className="main flex flex-wrap">
+              <div className="main flex flex-wrap mt-4">
                 {activePanelId === 1 && <MyBookings />}
-                {/* History Panel */}
                 {activePanelId === 2 && <MyHistory />}
-                {/* Update Profile Panel */}
                 {activePanelId === 3 && <UpdateProfile />}
               </div>
             </div>
           </div>
         </>
       ) : (
-        <div>
-          <p className="text-red-700">Login First</p>
+        <div className="w-full text-center mt-10">
+          <p className="text-red-700 font-bold">Please Login First</p>
         </div>
       )}
     </div>
