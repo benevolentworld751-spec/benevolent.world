@@ -52,14 +52,10 @@ app.use("/api/payment", paymentRoutes);
 const PORT = process.env.PORT || 5000;
 
 // 🚀 PRODUCTION MODE (Render)
-if (
-  process.env.NODE_ENV_CUSTOM === "production"
-) {
-  app.use(express.static(path.join(__dirname, "/client/dist")));
+if (process.env.NODE_ENV_CUSTOM === "production") {
+  app.use(express.static(path.join(__dirname, "client/dist")));
 
-  // ❗ Express 5 fix → "*" breaks; must use "/*"
-  // ✅ Fix: Use "*" for wildcard (matches everything)
-  app.get("*", (req, res) => {
+  app.get("/*", (req, res) => {
     res.sendFile(path.join(__dirname, "client", "dist", "index.html"));
   });
 } else {
@@ -67,6 +63,7 @@ if (
     res.send("Welcome to travel and tourism app");
   });
 }
+
 
 // Start server
 app.listen(PORT, () => {
