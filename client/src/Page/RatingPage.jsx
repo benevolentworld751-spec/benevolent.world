@@ -1,6 +1,8 @@
 import { Rating } from "@mui/material";
 import { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router";
+import { useParams, useNavigate,  Link } from "react-router-dom";
+
+
 import RatingCard from "../Page/RatingCard";
 const API_URL =
   import.meta.env.MODE === "development"

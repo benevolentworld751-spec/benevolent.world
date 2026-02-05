@@ -20,14 +20,9 @@ const AdminRoute = () => {
         });
 
         if (!mounted) return;
-
-        if (res.ok) {
-          setOk(true);
-        } else {
-          setOk(false);
-        }
+        setOk(res.ok);
       } catch (err) {
-        console.error(err);
+        console.error("Admin auth error:", err);
         if (mounted) setOk(false);
       }
     };
@@ -39,7 +34,7 @@ const AdminRoute = () => {
     };
   }, []);
 
-  if (ok === null) return <Spinner />; // still verifying
+  if (ok === null) return <Spinner />;
 
   return ok ? <Outlet /> : <Navigate to="/login" replace />;
 };

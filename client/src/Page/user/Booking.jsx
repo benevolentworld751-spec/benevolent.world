@@ -1,14 +1,14 @@
 import { useEffect, useState } from "react";
 import { FaClock, FaMapMarkerAlt } from "react-icons/fa";
 import { useSelector } from "react-redux";
-import { useNavigate, useParams } from "react-router";
+import { useNavigate, useParams } from "react-router-dom";
 import axios from "axios";
 import { toast } from "react-toastify";
 import Map from "../../components/Map";
 const API_URL =
   import.meta.env.MODE === "development"
-    ? "http://localhost:5000"
-    : import.meta.env.VITE_SERVER_URL;
+    ? import.meta.env.VITE_SERVER_URL
+    : "http://localhost:5000";
 
 const Booking = () => {
   const { currentUser } = useSelector((state) => state.user);

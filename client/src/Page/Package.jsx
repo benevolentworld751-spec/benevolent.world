@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router";
+import { useNavigate, useParams } from "react-router-dom";
 import { Swiper, SwiperSlide } from "swiper/react";
 import SwiperCore from "swiper";
 import { Navigation } from "swiper/modules";
@@ -14,8 +14,8 @@ import { FaClock } from "react-icons/fa";
 import { FaArrowRight } from "react-icons/fa";
 const API_URL =
   import.meta.env.MODE === "development"
-    ? "http://localhost:5000"
-    : import.meta.env.VITE_SERVER_URL;
+    ? import.meta.env.VITE_SERVER_URL
+    : "http://localhost:5000";
 
 const Package = () => {
   const [showMap, setShowMap] = useState(false);

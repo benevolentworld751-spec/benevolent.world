@@ -16,18 +16,13 @@ const PrivateRoute = () => {
     const authCheck = async () => {
       try {
         const res = await fetch(`${API_URL}/api/user/user-auth`, {
-          credentials: "include", // send cookie to backend
+          credentials: "include",
         });
 
         if (!mounted) return;
-
-        if (res.ok) {
-          setOk(true);
-        } else {
-          setOk(false);
-        }
+        setOk(res.ok);
       } catch (err) {
-        console.error(err);
+        console.error("User auth error:", err);
         if (mounted) setOk(false);
       }
     };
@@ -39,10 +34,8 @@ const PrivateRoute = () => {
     };
   }, []);
 
-  // Show spinner while auth is being verified
   if (ok === null) return <Spinner />;
 
-  // If authenticated, render nested routes; otherwise redirect to login
   return ok ? <Outlet /> : <Navigate to="/login" replace />;
 };
 
