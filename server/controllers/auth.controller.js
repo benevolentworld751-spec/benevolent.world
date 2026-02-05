@@ -182,7 +182,6 @@ export const googleAuthController = async (req, res) => {
 };
 
 // logout controller (UNCHANGED)
-
 export const logOutController = (req, res) => {
   try {
     res.clearCookie("X_TTMS_access_token", {

@@ -22,7 +22,6 @@ app.use(
   cors({
     origin: [
       "https://www.benevolent.world",
-      "https://benevolent.world",
       "http://localhost:5173",
       "http://localhost:5000",
       "http://localhost:3000",
@@ -49,7 +48,6 @@ app.use("/api/rating", ratingRoute);
 app.use("/api/booking", bookingRoute);
 app.use("/api/payment", paymentRoutes);
 
-const PORT = process.env.PORT || 5000;
 
 // 🚀 PRODUCTION MODE (Render)
 if (process.env.NODE_ENV_CUSTOM === "production") {
@@ -68,6 +66,8 @@ app.get(/^(?!\/api).*/, (req, res) => {
 
 
 // Start server
+const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
+

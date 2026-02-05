@@ -3,8 +3,9 @@ import { useSelector } from "react-redux";
 import { Link } from "react-router-dom";
 const API_URL =
   import.meta.env.MODE === "development"
-    ? "http://localhost:5000"
-    : import.meta.env.VITE_SERVER_URL;
+    ? import.meta.env.VITE_DEV_SERVER_URL
+    : "http://localhost:5000";
+    
 const AllBookings = () => {
   const { currentUser } = useSelector((state) => state.user);
   const [currentBookings, setCurrentBookings] = useState([]);
