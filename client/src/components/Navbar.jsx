@@ -13,8 +13,9 @@ const Navbar = () => {
   // ✅ 1. Define API_URL (Same logic as your Profile.jsx)
   const API_URL =
     import.meta.env.MODE === "development"
-      ? import.meta.env.VITE_SERVER_URL
-      : "http://localhost:5000";
+      ? "http://localhost:5000"
+      : import.meta.env.VITE_SERVER_URL;
+      
 
   const linkClass = (path) =>
     `hover:underline hover:scale-105 transition-all duration-150 ${

@@ -5,8 +5,8 @@ import { toast } from "react-toastify";
 
 const API_URL =
   import.meta.env.MODE === "development"
-    ? import.meta.env.VITE_SERVER_URL
-    : "http://localhost:5000";
+    ? "http://localhost:5000"
+    : import.meta.env.VITE_SERVER_URL;
     
 const MyBookings = () => {
   const { currentUser } = useSelector((state) => state.user);

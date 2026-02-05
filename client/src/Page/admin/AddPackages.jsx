@@ -5,9 +5,9 @@ import axios from "axios";
 
 const API_URL =
   import.meta.env.MODE === "development"
-    ? import.meta.env.VITE_DEV_SERVER_URL 
-    : "http://localhost:5000";
-
+    ? "http://localhost:5000"
+    : import.meta.env.VITE_SERVER_URL;
+    
 const AddPackages = () => {
   const [formData, setFormData] = useState({
     packageName: "",

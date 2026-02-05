@@ -12,10 +12,12 @@ import MapModal from "../components/MapModal";
 import { Autoplay } from "swiper/modules";
 import { FaClock } from "react-icons/fa";
 import { FaArrowRight } from "react-icons/fa";
+
+
 const API_URL =
   import.meta.env.MODE === "development"
-    ? import.meta.env.VITE_SERVER_URL
-    : "http://localhost:5000";
+    ? "http://localhost:5000"
+    : import.meta.env.VITE_SERVER_URL;
 
 const Package = () => {
   const [showMap, setShowMap] = useState(false);

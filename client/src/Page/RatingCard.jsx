@@ -1,10 +1,11 @@
 import { Rating } from "@mui/material";
 import { FaArrowDown, FaArrowUp } from "react-icons/fa";
 import defaultProfileImg from "../assets/logo.png"
+
 const API_URL =
   import.meta.env.MODE === "development"
-    ? import.meta.env.VITE_SERVER_URL
-    : "http://localhost:5000";
+    ? "http://localhost:5000"
+    : import.meta.env.VITE_SERVER_URL;
 
 
 const RatingCard = ({packageRatings }) => {
