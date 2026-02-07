@@ -10,7 +10,7 @@ const trendingData = [
   { id: 4, title: "Agra Fort", image: "/images/trending/agra.jpeg" },
   { id: 5, title: "Manali Trip", image: "/images/trending/manali.jpeg" },
   { id: 6, title: "Jaipur Royal", image: "/images/trending/jaipur.jpeg" },
-  { id: 7, title: "Jodhpur Heritage", image: "/images/trending/jodhpur.jpeg" },
+  { id: 7, title: "Jodhpur Heritage", image: "/images/trending/bali.jpeg" },
   { id: 8, title: "Nepal Trekking", image: "/images/trending/nepal.jpeg" },
   { id: 9, title: "Udaipur Palace", image: "/images/trending/udaipur.jpeg" },
   { id: 10, title: "Simla", image: "/images/trending/simla.jpeg" },
@@ -107,15 +107,19 @@ const TrendingPackages = () => {
       </AnimatePresence>
 
       {/* --- Floating WhatsApp Enquiry Icon (Fixed Bottom Right) --- */}
-      <a
+            <a
         href={`https://wa.me/${phoneNumber}?text=${waMessage}`}
         target="_blank"
         rel="noreferrer"
-        className="fixed bottom-6 right-6 z-40 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 hover:scale-110 transition-all duration-300 animate-bounce-slow flex items-center gap-2 group"
+        // Changed 'bottom-6' to 'bottom-28' to sit above the chatbot
+        className="fixed bottom-28 right-6 z-40 bg-green-500 text-white p-3 rounded-full shadow-xl hover:bg-green-600 hover:scale-110 transition-all duration-300 flex items-center justify-center gap-2 group"
+        style={{ width: "50px", height: "50px" }} // Ensures it's a perfect circle like the chatbot
       >
-        <FaWhatsapp size={32} />
-        <span className="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 ease-in-out whitespace-nowrap">
-          Enquire Now
+        <FaWhatsapp size={30} />
+
+        {/* Tooltip text that appears on hover (optional) */}
+        <span className="absolute right-14 bg-white text-gray-800 text-xs font-bold px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-md whitespace-nowrap">
+          Chat on WhatsApp
         </span>
       </a>
     </div>
