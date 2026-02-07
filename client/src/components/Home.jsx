@@ -6,11 +6,13 @@ import BlogPage from "../Page/BlogPage";
 import Hero from "../components/Hero";
 import PackagesPage from "../Page/PackagePage";
 import InternationalPack from "./InternationalPack";
+import TrendingPackages from "../components/TrendingPackage";
 
 const Home = () => {
   return (
     <>
      <Hero />
+     <TrendingPackages/>
      <PackagesPage />
      <InternationalPack />
      <BlogPage />
