@@ -127,7 +127,7 @@ const AskAIModal = ({
 
         {/* Quick Suggestion Buttons */}
         <div className="flex gap-2 mb-2 flex-wrap">
-          {["Visa", "Packages", "Flights", "Contact"].map((item) => (
+          {["Visa", "Packages", "Flights", "Whatsapp"].map((item) => (
             <button
               key={item}
               onClick={() => onAsk(item)}

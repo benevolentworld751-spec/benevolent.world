@@ -164,7 +164,6 @@ const Booking = () => {
     <div className="w-full flex flex-col items-center rounded-full">
       <div className="w-[95%] rounded-lg flex flex-col items-center p-6  shadow-md gap-6">
         <h1 className="text-center font-bold text-2xl">Book Package</h1>
-        {/* user info */}
         <div className="w-full flex flex-wrap justify-center gap-2">
           <div className="pr-3 md:border-r md:pr-6">
             <div className="w-full  flex items-center justify-center bg-[#EB662B]">

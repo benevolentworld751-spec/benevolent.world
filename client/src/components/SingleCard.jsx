@@ -4,42 +4,46 @@ import { Rating } from "@mui/material";
 import { motion } from "framer-motion";
 import { useState } from "react";
 import AskAIModal from "./AskAIModal";
-import axios from "axios";
+import { generateResponse } from "./utils/chatbotLogic";
+
 const API_URL =
   import.meta.env.MODE === "development"
     ? "http://localhost:5000"
     : import.meta.env.VITE_SERVER_URL;
-const SingleCard = ({ packageData }) => {
-  const [showModal, setShowModal] = useState(false);
-  const [aiReply, setAIReply] = useState("");
-  const [loading, setLoading] = useState(false);
-  const [defaultPrompt, setDefaultPrompt] = useState("");
 
-  const handleAsk = async (question) => {
-    setLoading(true);
-    try {
-      const res = await axios({
-        url: `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${
-          import.meta.env.VITE_GEMINI_API_KEY
-        }`,
-        method: "post",
-        data: {
-          contents: [
+const SingleCard = ({ packageData }) => {
+  const [defaultPrompt, setDefaultPrompt] = useState("");
+  const [showModal, setShowModal] = useState(false);
+    const [messages, setMessages] = useState([]);
+    const [loading, setLoading] = useState(false);
+  
+    const handleAsk = (question) => {
+      setLoading(true);
+      setMessages((prev) => [...prev, { role: "user", text: question }]);
+  
+      setTimeout(() => {
+        const response = generateResponse(question);
+  
+        if (typeof response === "string") {
+          setMessages((prev) => [...prev, { role: "bot", text: response }]);
+        } else {
+          setMessages((prev) => [
+            ...prev,
             {
-              parts: [{ text: question }],
+              role: "bot",
+              text: response.text,
+              action: response,
             },
-          ],
-        },
-      });
-      const response = res.data.candidates?.[0]?.content?.parts?.[0]?.text;
-      setAIReply(response || "No answer from AI.");
-    } catch (error) {
-      console.log(error);
-      setAIReply("Something went wrong!");
-    } finally {
-      setLoading(false);
-    }
-  };
+            {
+              role: "bot",
+              text: "💬 Would you like to chat with us on WhatsApp?",
+            },
+          ]);
+        }
+  
+        setLoading(false);
+      }, 800);
+    };
   return (
     <motion.div
       initial={{ opacity: 0, y: 50 }}
@@ -139,7 +143,7 @@ const SingleCard = ({ packageData }) => {
         isOpen={showModal}
         onClose={() => setShowModal(false)}
         onAsk={handleAsk}
-        reply={aiReply}
+        messages={messages}
         loading={loading}
         defaultPrompt={defaultPrompt}
       />

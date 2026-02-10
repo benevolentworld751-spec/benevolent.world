@@ -13,7 +13,6 @@ import { Autoplay } from "swiper/modules";
 import { FaClock } from "react-icons/fa";
 import { FaArrowRight } from "react-icons/fa";
 
-
 const API_URL =
   import.meta.env.MODE === "development"
     ? "http://localhost:5000"
@@ -25,7 +24,7 @@ const Package = () => {
   const { currentUser } = useSelector((state) => state.user);
   const params = useParams();
   const navigate = useNavigate();
-  const [packageData, setPackageData] = useState({ 
+  const [packageData, setPackageData] = useState({
     packageName: "",
     packageDescription: "",
     packageDestination: "",
@@ -44,7 +43,7 @@ const Package = () => {
   });
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(false);
- // const [copied, setCopied] = useState(false);
+  // const [copied, setCopied] = useState(false);
   const [ratingsData, setRatingsData] = useState({
     rating: 0,
     review: "",
@@ -56,14 +55,15 @@ const Package = () => {
 
   const [packageRatings, setPackageRatings] = useState([]);
   const [ratingGiven, setRatingGiven] = useState(false);
-  
+
   const getPackageData = async () => {
     try {
       setLoading(true);
-      const res = await fetch(`${API_URL}/api/package/get-package-data/${params?.id}`);
+      const res = await fetch(
+        `${API_URL}/api/package/get-package-data/${params?.id}`,
+      );
       const data = await res.json();
       if (data?.success) {
-        
         setPackageData({
           packageName: data?.packageData?.packageName,
           packageDescription: data?.packageData?.packageDescription,
@@ -136,7 +136,9 @@ const Package = () => {
 
   const getRatings = async () => {
     try {
-      const res = await fetch(`${API_URL}/api/rating/get-ratings/${params.id}/4`);
+      const res = await fetch(
+        `${API_URL}/api/rating/get-ratings/${params.id}/4`,
+      );
       const data = await res.json();
       if (data) {
         setPackageRatings(data);
@@ -151,7 +153,7 @@ const Package = () => {
   const checkRatingGiven = async () => {
     try {
       const res = await fetch(
-        `${API_URL}/api/rating/rating-given/${currentUser?._id}/${params?.id}`
+        `${API_URL}/api/rating/rating-given/${currentUser?._id}/${params?.id}`,
       );
       const data = await res.json();
       setRatingGiven(data?.given);
@@ -243,26 +245,42 @@ const Package = () => {
             </div>
           </div>
 
+          {/* Replace your existing Swiper div with this logic */}
           <div className="w-full md:w-1/2">
-            <Swiper
-              modules={[Autoplay]}
-              autoplay={{
-                delay: 2500,
-                disableOnInteraction: false,
-              }}
-              loop={true}
-              className="w-full h-[300px] md:h-[400px]"
-            >
-              {packageData.packageImages.map((img, i) => (
-                <SwiperSlide key={i}>
-                  <img
-                    src={`${API_URL}/images/${img}`}
-                    alt={`slide-${i}`}
-                    className="w-full h-full object-cover rounded-xl" // rounded-xl for smooth rounded corners
-                  />
-                </SwiperSlide>
-              ))}
-            </Swiper>
+            {packageData?.packageImages?.length > 0 ? (
+              <Swiper
+                // Add a key here! This forces React to re-create the Swiper
+                // only after images are loaded.
+                key={packageData.packageImages.length}
+                modules={[Autoplay, Navigation]}
+                navigation
+                autoplay={{
+                  delay: 2500,
+                  disableOnInteraction: false,
+                }}
+                loop={packageData.packageImages.length > 1} // Only loop if more than 1 image
+                className="w-full h-[300px] md:h-[400px]"
+              >
+                {packageData.packageImages.map((img, i) => (
+                  <SwiperSlide key={i}>
+                    <img
+                      src={`${API_URL}/images/${img}`}
+                      alt={`slide-${i}`}
+                      className="w-full h-full object-cover rounded-xl"
+                      onError={(e) => {
+                        e.target.src =
+                          "https://placehold.co/600x400?text=Image+Not+Found";
+                      }}
+                    />
+                  </SwiperSlide>
+                ))}
+              </Swiper>
+            ) : (
+              // Fallback if no images exist
+              <div className="w-full h-[300px] md:h-[400px] bg-gray-200 rounded-xl flex items-center justify-center">
+                <p className="text-gray-500">No Images Available</p>
+              </div>
+            )}
           </div>
         </div>
       )}
