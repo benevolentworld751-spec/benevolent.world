@@ -4,7 +4,7 @@ import { Rating } from "@mui/material";
 import { motion } from "framer-motion";
 import { useState } from "react";
 import AskAIModal from "./AskAIModal";
-import { generateResponse } from "./utils/chatbotLogic";
+import { generateResponse } from "../utils/chatbotLogic";
 
 const API_URL =
   import.meta.env.MODE === "development"
