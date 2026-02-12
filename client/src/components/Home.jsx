@@ -4,16 +4,18 @@ import AboutPage from "../Page/AboutPage";
 import Footer from "../components/Footer";
 import BlogPage from "../Page/BlogPage";
 import Hero from "../components/Hero";
-import PackagesPage from "../Page/PackagePage";
+// import PackagesPage from "../Page/PackagePage";
 import InternationalPack from "./InternationalPack";
 import TrendingPackages from "../components/TrendingPackage";
+import DomesticsPack from "./DomesticsPack";
 
 const Home = () => {
   return (
     <>
      <Hero />
      <TrendingPackages/>
-     <PackagesPage />
+     <DomesticsPack />
+     {/* <PackagesPage /> */}
      <InternationalPack />
      <BlogPage />
      <AboutPage />
