@@ -1,6 +1,6 @@
 
 import AboutPage from "../Page/AboutPage";
-import NewsLetter from "../components/NewsLetter"
+// import NewsLetter from "../components/NewsLetter"
 import Footer from "../components/Footer";
 import BlogPage from "../Page/BlogPage";
 import Hero from "../components/Hero";
@@ -17,7 +17,7 @@ const Home = () => {
      <InternationalPack />
      <BlogPage />
      <AboutPage />
-     <NewsLetter />
+     {/* <NewsLetter /> */}
      <Footer />
     </>
  

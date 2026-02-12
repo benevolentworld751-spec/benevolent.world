@@ -1,0 +1,137 @@
+export const domesticPackage = {
+  manali: [
+    {
+      id: 101,
+      slug: "manali-getaway",
+      title: "Manali Getaway – 5 Days / 4 Nights",
+      images: [
+        "/images/manali-tour-pack/manali-getaway/page1.jpg",
+        "/images/manali-tour-pack/manali-getaway/page2.jpg",
+        "/images/manali-tour-pack/manali-getaway/page3.jpg",
+        "/images/manali-tour-pack/manali-getaway/page4.jpg",
+      ],
+    },
+  ],
+  kashmir: [
+    {
+      id: 102,
+      slug: "kashmir-adventure-pack",      
+      title: "Kashmir Adventure – 7 Days / 6 Nights",
+      images: [
+        "/images/kashmir-adventure/kashmir-adventure-pack/page1.jpg",
+        "/images/kashmir-adventure/kashmir-adventure-pack/page2.jpg",    
+        "/images/kashmir-adventure/kashmir-adventure-pack/page3.jpg",
+        "/images/kashmir-adventure/kashmir-adventure-pack/page4.jpg",
+        "/images/kashmir-adventure/kashmir-adventure-pack/page5.jpg",
+      ],
+    },
+  ],
+  goa: [
+    {
+      id: 103,   
+    slug: "goa-beach-retreat",
+    title: "Goa Beach Retreat – 4 Days / 3 Nights",
+    images: [
+      "/images/goa-tour-pack/goa-beach-retreat/Waterz_page-0001.jpg",
+      "/images/goa-tour-pack/goa-beach-retreat/Waterz_page-0002.jpg",
+      "/images/goa-tour-pack/goa-beach-retreat/Waterz_page-0003.jpg",
+      "/images/goa-tour-pack/goa-beach-retreat/Waterz_page-0004.jpg",
+      "/images/goa-tour-pack/goa-beach-retreat/Waterz_page-0005.jpg",
+      "/images/goa-tour-pack/goa-beach-retreat/Waterz_page-0006.jpg",
+      "/images/goa-tour-pack/goa-beach-retreat/Waterz_page-0007.jpg",
+      "/images/goa-tour-pack/goa-beach-retreat/Waterz_page-0008.jpg",
+      "/images/goa-tour-pack/goa-beach-retreat/Waterz_page-0009.jpg",
+      "/images/goa-tour-pack/goa-beach-retreat/Waterz_page-0010.jpg",
+    ],
+  },
+  {
+      id: 104,   
+    slug: "darshan-tour-pack",
+    title: "Darshan Tour Pack – 4 Days / 3 Nights",
+    images: [
+      "/images/goa-tour-pack/darshan-tour-pack/page1.jpg",
+      "/images/goa-tour-pack/darshan-tour-pack/page2.jpg",
+        "/images/goa-tour-pack/darshan-tour-pack/page3.jpg",
+    ],
+  },
+  ],
+  chardham: [
+    {
+      id: 105,   
+    slug: "char-dham-yatra-12days",
+    title: "Char Dham Yatra – 10 Days / 9 Nights",
+    images: [
+      "/images/char-dham-yatra/char-dham-yatra-12days/page1.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page2.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page3.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page4.jpg",
+       "/images/char-dham-yatra/char-dham-yatra-12days/page5.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page6.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page7.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page8.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page9.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page10.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page11.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page12.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page13.jpg",
+      "/images/char-dham-yatra/char-dham-yatra-12days/page14.jpg",
+    ],
+  }, 
+  {
+      id: 106,   
+    slug: "do-dham-yatra-pack",
+    title: "Do Dham Yatra – 6 Days / 5 Nights",
+    images: [
+      "/images/char-dham-yatra/do-dham-yatra-pack/page1.jpg",
+      "/images/char-dham-yatra/do-dham-yatra-pack/page2.jpg",
+      "/images/char-dham-yatra/do-dham-yatra-pack/page3.jpg",
+      "/images/char-dham-yatra/do-dham-yatra-pack/page4.jpg",
+       "/images/char-dham-yatra/do-dham-yatra-pack/page5.jpg",
+      "/images/char-dham-yatra/do-dham-yatra-pack/page6.jpg",
+      "/images/char-dham-yatra/do-dham-yatra-pack/page7.jpg",
+      "/images/char-dham-yatra/do-dham-yatra-pack/page8.jpg",
+      "/images/char-dham-yatra/do-dham-yatra-pack/page9.jpg",
+      "/images/char-dham-yatra/do-dham-yatra-pack/page10.jpg",
+    ],
+  },       
+],
+  rajasthans: [
+    {
+      id: 107,   
+    slug: "rajasthan-adventure-pack",
+    title: "Rajasthan Adventure – 9 Days / 8 Nights",
+    images: [
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page1.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page2.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page3.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page4.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page5.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page6.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page7.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page8.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page9.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page10.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page11.jpg",
+      "/images/rajsthan-pakcage/rajasthan-adventure-pack/page12.jpg",
+
+    ],
+  },      
+],
+  utrakhand: [
+    {
+      id: 107,   
+    slug: "utrakhand-tour-pack",
+    title: "Utrakhand Tour – 7 Days / 6 Nights",
+    images: [
+      "/images/utrakhand-tour/utrakhand-tour-pack/page1.jpg",
+      "/images/utrakhand-tour/utrakhand-tour-pack/page2.jpg",
+      "/images/utrakhand-tour/utrakhand-tour-pack/page3.jpg",
+      "/images/utrakhand-tour/utrakhand-tour-pack/page4.jpg",
+      "/images/utrakhand-tour/utrakhand-tour-pack/page5.jpg",
+      "/images/utrakhand-tour/utrakhand-tour-pack/page6.jpg",
+      "/images/utrakhand-tour/utrakhand-tour-pack/page7.jpg",
+      "/images/utrakhand-tour/utrakhand-tour-pack/page8.jpg",
+    ],
+  },      
+]
+};

@@ -1,6 +1,5 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { useState } from "react";
-
 import Navbar from "./components/Navbar";
 import ScrollToTop from "./components/ScrollToTop";
 import Home from "./components/Home";
@@ -29,14 +28,13 @@ import RatingsPage from "./Page/user/RatingPage";
 import Package from "./Page/Package";
 import Booking from "./Page/user/Booking";
 import Contacts from "./components/Contacts";
-
 import { FaRobot } from "react-icons/fa";
 import AskAIModal from "./components/AskAIModal";
-
 import "react-toastify/dist/ReactToastify.css";
 import "./App.css";
-
 import { generateResponse } from "./utils/chatbotLogic";
+import DomesticsPack from "./components/DomesticsPack";
+import DomesticPackagePage from "./Page/DomesticPackagePage";
 
 function App() {
   const [showModal, setShowModal] = useState(false);
@@ -98,7 +96,8 @@ function App() {
       <Route path="/international-pack" element={<InternationalPack />} />
       <Route path="/packages/:country" element={<CountryPackagesPage />} />
       <Route path="/packages/detail/:slug" element={<PackageDetailPage />} />
-
+      <Route path="/domestic-pack" element={<DomesticsPack />} />
+      <Route path="/packages/:domestic" element={<DomesticPackagePage />} />
       {/* User Protected Routes */}
       <Route element={<PrivateRoute />}>
         <Route path="/profile/user" element={<Profile />} />
