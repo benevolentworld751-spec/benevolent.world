@@ -7,9 +7,9 @@ export const packages2 = [
     slug: "manali", // Optional slug for consistency
     duration: "5 Days / 4 Nights",
     price: 29999,
-    description:
-      "Experience paradise with crystal-clear waters and luxurious villas.",
+    description:"Experience paradise with crystal-clear waters and luxurious villas.",
     image: "https://lifelinetourism.in/wp-content/uploads/2022/05/manali-holiday-package.jpg",
+    
   },
   {
     id: 102,
@@ -18,8 +18,7 @@ export const packages2 = [
     slug: "kashmir", // Optional slug for consistency
     duration: "7 Days / 6 Nights",
     price: 39599,
-    description:
-      "Breathtaking views, cozy chalets, and mountain adventures await you.",
+    description:"Breathtaking views, cozy chalets, and mountain adventures await you.",
     image: "https://charzanholidays.com/wp-content/uploads/2024/07/blog-experience-shikara-ride-in-dal-lake-1637909418.jpg",
   },
   {
@@ -40,7 +39,6 @@ export const packages2 = [
     duration: "10 Days / 9 Nights",
     price: 35999,
     description: "Experience the spiritual and cultural richness of Rajasthan's Char Dham pilgrimage sites.",
-
     image: "https://bloominghimalaya.com/wp-content/uploads/2025/05/chardham.jpeg",
   }, 
   {
@@ -51,7 +49,6 @@ export const packages2 = [
     duration: "9 Days / 8 Nights",
     price: 51500,
     description: "Experience the spiritual and cultural richness of Rajasthan's scenic beauty.",
-
     image: "https://rajasthanyatra.in/blog/wp-content/uploads/2024/08/Customised-travel-packages-for-Rajasthan.webp",
   },
    {
@@ -62,7 +59,46 @@ export const packages2 = [
     duration: "7 Days / 6 Nights",
     price: 32500,
     description: "Experience the spiritual and cultural richness of Utrakhand's scenic beauty.",
-
     image: "https://www.musafirgoindia.com/assets/image/uttarakhand/5.png",
   },
+  {
+    id: 107,
+    title: "Wari Chora Meghalaya Tour",
+    location: "Meghalaya, India",
+    slug: "meghalaya", // Optional slug for consistency
+    duration: "4 Days / 3 Nights",
+    price:  18600,
+    description: "Experience the spiritual and cultural richness of Meghalaya's scenic beauty.",
+    image: "https://experiencedestination.com/wp-content/uploads/2025/07/Wari-Chora-1-800x510.webp",
+  },
+  {
+    id: 108,
+    title: "Odisha Cultural Tour",
+    location: "Odisha, India",
+    slug: "odisha", // Optional slug for consistency
+    duration: "3 Days / 2 Nights",
+    price:  11600,
+    description: "Experience the spiritual and cultural richness of Odisha's scenic beauty.",
+    image: "https://www.odisha-tourism.org/wp-content/uploads/2018/12/temples.jpg",
+  },
+  {
+    id: 109,
+    title: "Ramya Temple Tour",
+    location: "Tamil Nadu, India",
+    slug: "tamilnadu", // Optional slug for consistency
+    duration: "10 Days / 9 Nights, 120 Adualts" ,
+    price:  1320000,
+    description: "The Ramanathaswamy Temple in Rameswaram, Tamil Nadu, is a premier Hindu pilgrimage site, renowned as one of the 12 Jyotirlinga temples and part of the Char Dham. Dedicated to Lord Shiva, it is famous for its 22 sacred water bodies (teerthams), massive, intricate corridors, and association with Lord Rama.",
+    image: "https://onlinetourandtravel.com/wp-content/uploads/2019/11/Tirupati-darshan-with-rameshwaram-temple-812x406.png",
+  },
+  {
+    id: 110,
+    title: "Ladakh Adventure",
+    location: "Ladakh, India",
+    slug: "ladakh", // Optional slug for consistency
+    duration: "5 Days / 4 Nights 02 Adults" ,
+    price:  20202,
+    description: "Experience the breathtaking landscapes and unique culture of Ladakh, a high-altitude desert in the Indian Himalayas.",
+    image: "https://i0.wp.com/www.tusktravel.com/blog/wp-content/uploads/2022/01/Leh-Ladakh-Trekking.jpg?resize=800%2C547&ssl=1",
+  }
 ];

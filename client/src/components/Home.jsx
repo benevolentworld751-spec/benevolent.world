@@ -1,4 +1,3 @@
-
 import AboutPage from "../Page/AboutPage";
 // import NewsLetter from "../components/NewsLetter"
 import Footer from "../components/Footer";
@@ -14,7 +13,7 @@ const Home = () => {
     <>
      <Hero />
      <TrendingPackages/>
-     <DomesticsPack />
+     <DomesticsPack limit={6}/>
      {/* <PackagesPage /> */}
      <InternationalPack />
      <BlogPage />

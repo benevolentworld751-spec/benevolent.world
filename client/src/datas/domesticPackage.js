@@ -133,5 +133,135 @@ export const domesticPackage = {
       "/images/utrakhand-tour/utrakhand-tour-pack/page8.jpg",
     ],
   },      
-]
+],
+  meghalaya:[
+    {
+      id: 108,   
+    slug: "wari-chora-tour-pack",
+    title: "Wari Chora Meghalaya Tour – 4 Days / 3 Nights",
+    images: [
+      "/images/wari-chora-meghalaya/wari-chora-tour-pack/page1.jpg",
+      "/images/wari-chora-meghalaya/wari-chora-tour-pack/page2.jpg",
+      "/images/wari-chora-meghalaya/wari-chora-tour-pack/page3.jpg",
+    ],
+  },      
+],
+  odisha:[
+    {
+      id: 109,   
+    slug: "1-night-&-2-days-deoghar-package",
+    title: "Odisha Cultural Tour – 2 Days / 1 Night",
+    images: [
+      "/images/odisha-tour-pack/1-night-&-2-days-deoghar-package/page1.jpg",
+      "/images/odisha-tour-pack/1-night-&-2-days-deoghar-package/page2.jpg",
+      "/images/odisha-tour-pack/1-night-&-2-days-deoghar-package/page3.jpg",
+    ],
+    },
+    {
+      id: 110,   
+    slug: "2-night-&-3-days-raipur-promotional-package",
+    title: "Odisha Cultural Tour – 3 Days / 2 Nights",
+    images: [
+      "/images/odisha-tour-pack/2-night-&-3-days-raipur-promotional-package/page1.jpg",
+      "/images/odisha-tour-pack/2-night-&-3-days-raipur-promotional-package/page2.jpg",   
+      "/images/odisha-tour-pack/2-night-&-3-days-raipur-promotional-package/page3.jpg",
+    ],
+  }, 
+  {
+      id: 111,   
+    slug: "3-night-&-4-days-odisha-packages",
+    title: "Odisha Temples Tour – 4 Days / 3 Nights",
+    images: [
+      "/images/odisha-tour-pack/3-night-&-4-days-odisha-packages/page1.jpg",
+      "/images/odisha-tour-pack/3-night-&-4-days-odisha-packages/page2.jpg",   
+      "/images/odisha-tour-pack/3-night-&-4-days-odisha-packages/page3.jpg",
+      "/images/odisha-tour-pack/3-night-&-4-days-odisha-packages/page4.jpg",
+      "/images/odisha-tour-pack/3-night-&-4-days-odisha-packages/page5.jpg",
+      "/images/odisha-tour-pack/3-night-&-4-days-odisha-packages/page6.jpg",
+      "/images/odisha-tour-pack/3-night-&-4-days-odisha-packages/page7.jpg",
+      "/images/odisha-tour-pack/3-night-&-4-days-odisha-packages/page8.jpg",   
+      "/images/odisha-tour-pack/3-night-&-4-days-odisha-packages/page9.jpg",
+      "/images/odisha-tour-pack/3-night-&-4-days-odisha-packages/page10.jpg",
+        ],
+  }, 
+  {
+      id: 112,   
+    slug: "jain-tour-5-night-&-6-days",
+    title: "Odisha Jain Tour – 6 Days / 5 Nights", 
+    images: [
+      "/images/odisha-tour-pack/jain-tour-5-night-&-6-days/page1.jpg",
+      "/images/odisha-tour-pack/jain-tour-5-night-&-6-days/page2.jpg",   
+      "/images/odisha-tour-pack/jain-tour-5-night-&-6-days/page3.jpg",
+      "/images/odisha-tour-pack/jain-tour-5-night-&-6-days/page4.jpg",   
+      "/images/odisha-tour-pack/jain-tour-5-night-&-6-days/page5.jpg",
+    ],
+  },
+  {
+    id: 113,
+    slug: "odisha-museums-tour",
+    title: "Odisha Museums Tour – 6 Days / 5 Nights",
+    images: [
+      "/images/odisha-tour-pack/odisha-museums-tour/page1.jpg",
+      "/images/odisha-tour-pack/odisha-museums-tour/page2.jpg",   
+      "/images/odisha-tour-pack/odisha-museums-tour/page3.jpg",
+       "/images/odisha-tour-pack/odisha-museums-tour/page4.jpg",
+      "/images/odisha-tour-pack/odisha-museums-tour/page5.jpg",   
+      "/images/odisha-tour-pack/odisha-museums-tour/page6.jpg",
+    ],
+  }    
+],
+  tamilnadu:[
+    {
+      id: 114,
+    slug: "ramya-temple-tour-pack",
+    title: "Ramya Temple Tour – 10 Days / 9 Nights",
+    images: [
+      "/images/tamilnadu-tour-pack/ramya-temple-tour-pack/page1.jpg",
+      "/images/tamilnadu-tour-pack/ramya-temple-tour-pack/page2.jpg",
+      "/images/tamilnadu-tour-pack/ramya-temple-tour-pack/page3.jpg",
+
+    ],
+  },
+  ],
+  ladakh:[
+    {
+      id: 115,    
+    slug: "ladakh-tour-pack",
+    title: "Ladakh Tour – 5 Days / 4 Nights",
+    images: [
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page1.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page2.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page3.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page4.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page5.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page6.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page7.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page8.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page9.jpg",
+       "/images/ladakh-tour-pack/ladakh-tour-pack/page10.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page11.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page12.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page13.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page14.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page15.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page16.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page17.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page18.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page19.jpg",
+       "/images/ladakh-tour-pack/ladakh-tour-pack/page20.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page21.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page22.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page23.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page24.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page25.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page26.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page27.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page28.jpg",
+      "/images/ladakh-tour-pack/ladakh-tour-pack/page29.jpg",
+       "/images/ladakh-tour-pack/ladakh-tour-pack/page30.jpg",
+    ],
+  },
+  ],
 };
+    
+
