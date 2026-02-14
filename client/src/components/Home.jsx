@@ -1,9 +1,9 @@
 
 import AboutPage from "../Page/AboutPage";
 //import NewsLetter from "../components/NewsLetter"
-import Footer from "../components/Footer";
+import Footer from "./Footer";
 import BlogPage from "../Page/BlogPage";
-import Hero from "../components/Hero";
+import Hero from "./Hero";
 // import PackagesPage from "../Page/PackagePage";
 import International_pack from "./InternationalPack";
 import TrendingPackage from "./TrendingPackage";
