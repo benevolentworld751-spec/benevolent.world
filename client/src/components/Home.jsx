@@ -6,14 +6,14 @@ import BlogPage from "../Page/BlogPage";
 import Hero from "../components/Hero";
 // import PackagesPage from "../Page/PackagePage";
 import International_pack from "./InternationalPack";
-import TrendingPackages from "../components/TrendingPackages";
+import TrendingPackage from "./TrendingPackage";
 import DomesticPack from "./DomesticsPack";
 
 const Home = () => {
   return (
     <>
      <Hero />
-     <TrendingPackages/>
+     <TrendingPackage/>
      <DomesticPack limit={6}/> 
      {/* <PackagesPage /> */}
      <International_pack />
