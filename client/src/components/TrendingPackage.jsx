@@ -10,7 +10,7 @@ const trendingData = [
   { id: 4, title: "Agra Fort", image: "/images/trending/agra.jpeg" },
   { id: 5, title: "Manali Trip", image: "/images/trending/manali.jpeg" },
   { id: 6, title: "Jaipur Royal", image: "/images/trending/jaipur.jpeg" },
-  { id: 7, title: "Jodhpur Heritage", image: "/images/trending/bali.jpeg" },
+  { id: 7, title: "Bali Paradise", image: "/images/trending/bali.jpeg" },
   { id: 8, title: "Nepal Trekking", image: "/images/trending/nepal.jpeg" },
   { id: 9, title: "Udaipur Palace", image: "/images/trending/udaipur.jpeg" },
   { id: 10, title: "Simla", image: "/images/trending/simla.jpeg" },
