@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import { useState } from "react";
 import Navbar from "./components/Navbar";
 import ScrollToTop from "./components/ScrollToTop";
@@ -72,8 +72,6 @@ function App() {
 
   return (
     <>
-      <Router>
-
         <Navbar />
         <ScrollToTop />
 
@@ -146,7 +144,7 @@ function App() {
           {/* 404 */}
           <Route path="*" element={<NotFound />} />
         </Routes>
-      </Router>
+    
 
       {/* AI Button */}
       <button
