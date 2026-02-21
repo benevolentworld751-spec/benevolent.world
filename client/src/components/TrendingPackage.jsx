@@ -15,7 +15,7 @@ const trendingData = [
   { id: 9, title: "Simla", image: "/images/trending/simla.jpeg" },
   { id: 10, title: "Colombo", image: "/images/trending/colombo.jpeg" },
   { id: 11, title: "Jodhpur", image: "/images/trending/jodhpur.jpeg" },
-  { id: 12, title: "Goa Beaches", image: "/images/trending/goa.jpeg" },
+  { id: 12, title: "Bali", image: "/images/trending/bali.jpeg" },
 ];
 
 const TrendingPackages = () => {

@@ -262,6 +262,34 @@ export const domesticPackage = {
     ],
   },
   ],
+   northeast:[
+      {
+    id: 116,    
+    slug: "north-east-tour-pack",
+    title: "Northeast India Tour – 10 Days / 9 Nights",
+    images: [
+      "/images/north-east-tour/north-east-tour-pack/page1.jpg",
+      "/images/north-east-tour/north-east-tour-pack/page2.jpg",
+      "/images/north-east-tour/north-east-tour-pack/page3.jpg",
+      "/images/north-east-tour/north-east-tour-pack/page4.jpg",
+      "/images/north-east-tour/north-east-tour-pack/page5.jpg",
+    ]
+    }
+  ],
+  mussoorie:[
+    {
+    id: 117,  
+    slug: "mussoorie-tour-pack",
+    title: "Mussoorie Tour – 5 Days / 4 Nights",
+    images: [
+      "/images/mussoorie/mussoorie-tour-pack/page1.jpg",
+      "/images/mussoorie/mussoorie-tour-pack/page2.jpg",
+      "/images/mussoorie/mussoorie-tour-pack/page3.jpg",
+      "/images/mussoorie/mussoorie-tour-pack/page4.jpg",
+      "/images/mussoorie/mussoorie-tour-pack/page5.jpg",
+    ]   
+  }
+]
 };
     
 
