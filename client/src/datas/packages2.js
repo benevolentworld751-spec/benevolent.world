@@ -79,7 +79,7 @@ export const packages2 = [
     duration: "3 Days / 2 Nights",
     price:  11600,
     description: "Experience the spiritual and cultural richness of Odisha's scenic beauty.",
-    image: "https://www.odisha-tourism.org/wp-content/uploads/2018/12/temples.jpg",
+    image: "https://th.bing.com/th/id/OIP.GTsCY_FevQXZr7pSO0ghfAHaDq?w=313&h=173&c=7&r=0&o=7&pid=1.7&rm=3",
   },
   {
     id: 109,
