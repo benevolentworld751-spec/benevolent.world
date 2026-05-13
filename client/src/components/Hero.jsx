@@ -36,7 +36,7 @@ const Hero = () => {
         </p>
         <Link
         // Added onClick handler
-          to="/holiday" // Change this to your desired route
+          to="/package" // Change this to your desired route
           className="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-8 rounded-full text-lg shadow-lg transform hover:scale-105 transition-all duration-300 animate-fadeInUp [animation-delay:0.4s]"
         >
           Plan Your Trip
