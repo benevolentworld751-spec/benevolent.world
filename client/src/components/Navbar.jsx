@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import logo from "../assets/logo.png";
-import defaultAvatar from "../assets/about.jpg"; // Renamed for clarity
+import defaultAvatar from "../assets/about.jpg";
 import { useSelector } from "react-redux";
-import { FaChevronDown } from "react-icons/fa";
+import { FaChevronDown, FaPlane } from "react-icons/fa";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -13,7 +13,6 @@ const Navbar = () => {
   const location = useLocation();
   const activeLink = location.pathname;
 
-  // ✅ 1. Define API_URL (Same logic as your Profile.jsx)
   const API_URL =
     import.meta.env.MODE === "development"
       ? "http://localhost:5000"
@@ -24,7 +23,6 @@ const Navbar = () => {
       activeLink === path ? "underline text-orange-500" : ""
     }`;
 
-  // ✅ 2. Helper to get the correct Profile Image URL
   const getUserImage = () => {
     if (!currentUser?.avatar) return defaultAvatar;
     return currentUser.avatar.startsWith("http")
@@ -32,7 +30,6 @@ const Navbar = () => {
       : `${API_URL}/images/${currentUser.avatar}`;
   };
 
-  // ✅ 3. Determine the correct profile path based on App.js routes
   const profilePath =
     currentUser?.user_role === 1 ? "/profile/admin" : "/profile/user";
 
@@ -114,7 +111,6 @@ const Navbar = () => {
                 />
               </button>
 
-              {/* Dropdown */}
               {isPackageOpen && (
                 <div className="absolute left-0 mt-2 w-52 bg-white shadow-lg rounded-lg transition-all duration-200 z-50">
                   <Link
@@ -124,7 +120,6 @@ const Navbar = () => {
                   >
                     Domestic Packages
                   </Link>
-
                   <Link
                     to="/packages/international"
                     className="block px-4 py-2 text-gray-700 hover:bg-blue-100 rounded-b-lg"
@@ -134,6 +129,19 @@ const Navbar = () => {
                   </Link>
                 </div>
               )}
+            </li>
+
+            {/* ✈️ Flight Link */}
+            <li>
+              <Link
+                to="/flights"
+                className={`flex items-center gap-1 font-semibold text-blue-600 hover:text-blue-800 transition-colors duration-200 ${
+                  activeLink === "/flights" ? "underline text-orange-500" : ""
+                }`}
+              >
+                <FaPlane size={14} className="inline" />
+                Flights
+              </Link>
             </li>
 
             <li>
@@ -157,7 +165,6 @@ const Navbar = () => {
 
           <div className="flex-1 flex justify-end items-center">
             {currentUser ? (
-              // ✅ 4. Link points to profilePath (/profile/user), NOT just /profile
               <Link to={profilePath}>
                 <img
                   src={getUserImage()}
@@ -202,7 +209,6 @@ const Navbar = () => {
                 <span className="text-gray-700 text-lg font-semibold">
                   Packages
                 </span>
-
                 <Link
                   to="/packages/domestic"
                   onClick={() => setIsOpen(false)}
@@ -210,13 +216,24 @@ const Navbar = () => {
                 >
                   Domestic Packages
                 </Link>
-
                 <Link
                   to="/packages/international"
                   onClick={() => setIsOpen(false)}
                   className="text-gray-600 hover:text-blue-600 text-md"
                 >
                   International Packages
+                </Link>
+              </li>
+
+              {/* ✈️ Mobile Flight Link */}
+              <li>
+                <Link
+                  to="/flights"
+                  onClick={() => setIsOpen(false)}
+                  className="flex items-center gap-2 text-blue-600 hover:text-blue-800 font-semibold text-lg"
+                >
+                  <FaPlane size={16} />
+                  Flights
                 </Link>
               </li>
 
@@ -249,7 +266,6 @@ const Navbar = () => {
               </li>
               <li>
                 {currentUser ? (
-                  // ✅ 5. Fixed Mobile Link as well
                   <Link to={profilePath} onClick={() => setIsOpen(false)}>
                     <div className="flex items-center gap-2">
                       <img

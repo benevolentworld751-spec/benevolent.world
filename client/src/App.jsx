@@ -35,6 +35,10 @@ import AskAIModal from "./components/AskAIModal";
 import "react-toastify/dist/ReactToastify.css";
 import "./App.css";
 import { generateResponse } from "./utils/chatbotLogic";
+import FlightQuery from "./Page/Flightquery";
+
+
+
 
 function App() {
   const [showModal, setShowModal] = useState(false);
@@ -86,6 +90,7 @@ function App() {
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<Contacts />} />
+          <Route path="/flights" element={<FlightQuery />} />
 
           {/* ================= PACKAGES STRUCTURE ================= */}
 

@@ -1,7 +1,7 @@
 // About.jsx
 import LogoImg from "../assets/real_logo.jpeg";
 import SanaImg from "../assets/sana.png";
-import RuksharImg from "../assets/rukshars.jpeg";
+import RishiJolly from "../assets/rishi.jpeg";
 import DanishImg from "../assets/danish.jpeg"; // replace with correct filename if needed
 
 const teamMembers = [
@@ -12,8 +12,8 @@ const teamMembers = [
   },
   {
     id: 2,
-    name: "Rukshar Khan",
-    image: RuksharImg,
+    name: "Rishi Jolly",
+    image: RishiJolly,
   },
   {
     id: 3,
