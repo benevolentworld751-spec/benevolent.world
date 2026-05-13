@@ -5,7 +5,16 @@ export const generateResponse = (question) => {
   const q = question.toLowerCase();
 
   if (q.match(/\b(hi|hello|hey|namaste)\b/)) {
-    return "👋 Hello! Welcome to Benevolent World Travel. How can I assist you today?";
+    // return "👋 Hello! Welcome to Benevolent World Travel. How can I assist you today?";
+    return ["Welcome to our Travel Assistance Center ✈️",
+            "How can we help you today?",
+            "Flight Booking",
+            "Hotel Booking",
+            "Holiday Packages",
+            "Visa Assistance",
+            "Umrah Packages",
+            "Customer Support"
+    ];
   }
 
   if (q.includes("thank")) {
@@ -36,7 +45,11 @@ export const generateResponse = (question) => {
     if (q.includes("group")) {
       return "🧳 Group tour packages are available with special discounts. Ideal for friends & corporate trips.";
     }
+    if (q.includes("umrah Packages") || q.includes("umrah")) {
+      return "🕋 We offer Umrah packages that include flights, accommodation, visa assistance & guided tours in Makkah and Madinah.";
+    }
     return "🌍 We offer domestic & international holiday packages. Explore the Packages page to find the perfect trip.";
+
   }
 
   if (q.includes("dubai")) {
@@ -99,7 +112,7 @@ export const generateResponse = (question) => {
   return {
     type: "contact",
     text: "📞 You can reach us instantly using WhatsApp or call us directly.",
-    phone: "9871047857",
+    phone: "+91 9871047857",
     mapLink: "https://maps.google.com/?q=Benevolent+World+Travel+Dwarka+Delhi"
   };
 }
