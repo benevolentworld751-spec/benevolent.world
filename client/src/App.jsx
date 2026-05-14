@@ -36,7 +36,7 @@ import "react-toastify/dist/ReactToastify.css";
 import "./App.css";
 import { generateResponse } from "./utils/chatbotLogic";
 import FlightQuery from "./Page/Flightquery";
-
+import TrendingPackages from "./components/TrendingPackage";
 
 
 
@@ -96,7 +96,7 @@ function App() {
 
           {/* Main Packages Page */}
           <Route path="/packages" element={<PackagesPage />} />
-
+          <Route path="/trendpackage" element={<PackagesPage />} />
           {/* Domestic Packages */}
           <Route path="/packages/domestic" element={<DomesticsPack />} />
           <Route
