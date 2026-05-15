@@ -96,7 +96,7 @@ function App() {
 
           {/* Main Packages Page */}
           <Route path="/packages" element={<PackagesPage />} />
-          <Route path="/trendpackage" element={<PackagesPage />} />
+          <Route path="/trendpackage" element={<TrendingPackages />} />
           {/* Domestic Packages */}
           <Route path="/packages/domestic" element={<DomesticsPack />} />
           <Route
