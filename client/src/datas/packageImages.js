@@ -1,4 +1,26 @@
 export const packageImages = {
+  vietnam: [
+    {
+      id: 0,
+      slug: "vietnam-adventure-da-nang-hoi-an-beach-culture-5d4n",
+      title: "Vietnam Adventure Da Nang & Hoi An Beach & Culture 5D4N",
+      images: [
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0001.jpg",
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0002.jpg",
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0003.jpg", 
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0004.jpg", 
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0005.jpg",   
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0006.jpg", 
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0007.jpg", 
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0008.jpg", 
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0009.jpg", 
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0010.jpg", 
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0011.jpg",
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0012.jpg", 
+        "/images/vietnam/Vietnam Package - Benevolent World_page-0013.jpg", 
+      ],
+    },
+    ],
   georgia: [
       {
       id: 1,

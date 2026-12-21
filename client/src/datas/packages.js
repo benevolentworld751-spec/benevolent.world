@@ -1,6 +1,15 @@
 // datas/packages.js
 export const packages = [
   {
+    id: 0,
+    title: "Vietnam Adventure phu quoc & island escape",
+    location: "Vietnam",
+    slug: "vietnam", // Matches packageImages.vietnam 
+    duration: "5 Days / 4 Nights",
+    price: 34196,
+    image: "https://sundmc.com/wp-content/uploads/2026/07/tour-ghep-da-nangh-hang-ngay.jpg",
+  },
+  {
     id: 1,
     title: "Georgia Getaway",
     location: "Georgia",
@@ -25,6 +34,6 @@ export const packages = [
     slug: "azerbaijan", // Matches packageImages.azerbaijan
     duration: "Various Durations",
     price: 139999,
-    image: "https://itinerarydiary.com/public/package_images/01733937361.webp",
+    image: "https://www.lgtholidays.com/wp-content/uploads/2025/05/brilliant-baku-trip-packages.jpg",
   },
 ];

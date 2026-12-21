@@ -4,18 +4,14 @@ import { FaWhatsapp, FaTimes } from "react-icons/fa"; // Ensure you have react-i
 
 // 1. DATA: Add your 12 Image paths here
 const trendingData = [
-  { id: 1,title: "Darjeeling Tour",image: "/images/trending/darjeeling.jpeg"}, // Replace with your actual path
-  { id: 2,title: "Srinagar Snow",image: "/images/trending/srinagar.jpeg"},   // Replace with your actual path},
-  { id: 3, title: "Kerala Bliss", image: "/images/trending/kerala.jpeg" },
-  { id: 4, title: "Agra Fort", image: "/images/trending/agra.jpeg" },
-  { id: 5, title: "Manali Trip", image: "/images/trending/manali.jpeg" },
-  { id: 6, title: "Jaipur Royal", image: "/images/trending/jaipur.jpeg" },
-  { id: 7, title: "Nepal Trekking", image: "/images/trending/nepal.jpeg" },
-  { id: 8, title: "Udaipur Palace", image: "/images/trending/udaipur.jpeg" },
-  { id: 9, title: "Simla", image: "/images/trending/simla.jpeg" },
-  { id: 10, title: "Colombo", image: "/images/trending/colombo.jpeg" },
-  { id: 11, title: "Jodhpur", image: "/images/trending/jodhpur.jpeg" },
-  { id: 12, title: "Bali", image: "/images/trending/bali.jpeg" },
+    // Replace with your actual path
+  { id: 1,title: "Kashmir",image: "/images/trending/kashmir package.jpeg"},   // Replace with your actual path},
+  { id: 2, title: "Kerala Bliss", image: "/images/trending/kerala.jpeg" },
+  { id: 3, title: "Vietnam", image: "/images/trending/Vietnam_ A Vibrant Journey Awaits.png" },
+  { id: 4, title: "Ha long Bay", image: "/images/trending/Vietnam Ha long Bay.png" },
+  { id: 5, title: "Da Nang & Hoi An", image: "/images/trending/Vietnam Da nand Hanoi.png" },
+  { id: 6, title: "Ba Na Hills", image: "/images/trending/Vietnam Ba na Hills.png" },
+  { id: 7, title: "Phu Quoc", image: "/images/trending/Vietnam pha qouc.png" },
 ];
 
 const TrendingPackages = () => {
