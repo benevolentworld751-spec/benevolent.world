@@ -60,6 +60,139 @@ export const domesticPackage = {
       ],
     },
   ],
+  northeast: [
+    {
+      id: 100,
+      slug: "Arunachal, Nagaland & Assam",
+      title: "North East India Tribal Tour",
+      images: [
+        "/images/north-east-india/Arunachal, Nagaland & Assam/Arunachal, Nagaland & Assam_page-0001.jpg",
+        "/images/north-east-india/Arunachal, Nagaland & Assam/Arunachal, Nagaland & Assam_page-0002.jpg",
+        "/images/north-east-india/Arunachal, Nagaland & Assam/Arunachal, Nagaland & Assam_page-0003.jpg",
+        "/images/north-east-india/Arunachal, Nagaland & Assam/Arunachal, Nagaland & Assam_page-0004.jpg",
+        "/images/north-east-india/Arunachal, Nagaland & Assam/Arunachal, Nagaland & Assam_page-0005.jpg",
+        "/images/north-east-india/Arunachal, Nagaland & Assam/Arunachal, Nagaland & Assam_page-0006.jpg",
+        "/images/north-east-india/Arunachal, Nagaland & Assam/Arunachal, Nagaland & Assam_page-0007.jpg",
+      ],  
+    },
+     {
+      id: 119,
+      slug: "Dimapur- Kohima-Dimapur",
+      title: "Dimapur- Kohima-Dimapur Tour",
+      images: [
+        "/images/north-east-india/Dimapur- Kohima-Dimapur/Dimapur- Kohima-Dimapur_page-0001.jpg",
+        "/images/north-east-india/Dimapur- Kohima-Dimapur/Dimapur- Kohima-Dimapur_page-0002.jpg",
+      ],  
+    },
+      {
+      id: 120,
+      slug: "Ghy-shil-cher-maw-daw-knp-bom-taw-dir-ghy",
+      title: "Ghy-shil-cher-maw-daw-knp-bom-taw-dir-ghy Tour",
+      images: [
+        "/images/north-east-india/Ghy-shil-cher-maw-daw-knp-bom-taw-dir-ghy/Ghy-shil-cher-maw-daw-knp-bom-taw-dir-ghy_page-0001.jpg",
+        "/images/north-east-india/Ghy-shil-cher-maw-daw-knp-bom-taw-dir-ghy/Ghy-shil-cher-maw-daw-knp-bom-taw-dir-ghy_page-0002.jpg",
+        "/images/north-east-india/Ghy-shil-cher-maw-daw-knp-bom-taw-dir-ghy/Ghy-shil-cher-maw-daw-knp-bom-taw-dir-ghy_page-0003.jpg",
+        "/images/north-east-india/Ghy-shil-cher-maw-daw-knp-bom-taw-dir-ghy/Ghy-shil-cher-maw-daw-knp-bom-taw-dir-ghy_page-0004.jpg",
+      ],  
+    },   
+      {
+      id: 121,
+      slug: "Guwahati- Tawang",
+      title: "Guwahati- Tawang Tour",
+      images: [
+        "/images/north-east-india/Guwahati- Tawang/Guwahati- Tawang_page-0001.jpg",
+        "/images/north-east-india/Guwahati- Tawang/Guwahati- Tawang_page-0002.jpg",
+        "/images/north-east-india/Guwahati- Tawang/Guwahati- Tawang_page-0003.jpg",
+      ],
+    },
+    {
+      id: 122,
+      slug: "Imphal itinerary",
+      title: "Imphal Itinerary",
+      images: [
+        "/images/north-east-india/Imphal itinerary/Imphal itinerary_page-0001.jpg",
+        "/images/north-east-india/Imphal itinerary/Imphal itinerary_page-0002.jpg",
+      ],
+    },
+     {
+      id: 123,
+      slug: "Itinerary with Meghalaya",
+      title: "Itinerary with Meghalaya",
+      images: [
+        "/images/north-east-india/Itinerary with Meghalaya/Itinerary with Meghalaya_page-0001.jpg",
+        "/images/north-east-india/Itinerary with Meghalaya/Itinerary with Meghalaya_page-0002.jpg",
+      ],
+    },
+         {
+      id: 124,
+      slug: "Itinerary with National Parks",
+      title: "Itinerary with National Parks",
+      images: [
+        "/images/north-east-india/Itinerary with National Parks/Itinerary with National Parks_page-0001.jpg",
+        "/images/north-east-india/Itinerary with National Parks/Itinerary with National Parks_page-0002.jpg",
+        "/images/north-east-india/Itinerary with National Parks/Itinerary with National Parks_page-0003.jpg",
+      ],
+    },
+    {
+      id: 125,
+      slug: "Itinerary with Tawang",
+      title: "Itinerary with Tawang",
+      images: [
+        "/images/north-east-india/Itinerary with Tawang/Itinerary with Tawang_page-0001.jpg",
+        "/images/north-east-india/Itinerary with Tawang/Itinerary with Tawang_page-0002.jpg",
+        "/images/north-east-india/Itinerary with Tawang/Itinerary with Tawang_page-0003.jpg",
+        "/images/north-east-india/Itinerary with Tawang/Itinerary with Tawang_page-0004.jpg",
+      ],
+    },
+     {
+      id: 126,
+      slug: "Silghat to Guwahati (5N6D)",
+      title: "Silghat to Guwahati (5N6D)",
+      images: [
+        "/images/north-east-india/Silghat to Guwahati (5N6D)/Silghat to Guwahati (5N6D)_page-0001.jpg",
+        "/images/north-east-india/Silghat to Guwahati (5N6D)/Silghat to Guwahati (5N6D)_page-0002.jpg",
+        "/images/north-east-india/Silghat to Guwahati (5N6D)/Silghat to Guwahati (5N6D)_page-0003.jpg",
+        "/images/north-east-india/Silghat to Guwahati (5N6D)/Silghat to Guwahati (5N6D)_page-0004.jpg",
+      ],
+    },
+      {
+      id: 127,
+      slug: "Wild Assam & Arunachal",
+      title: "Wild Assam & Arunachal",
+      images: [
+        "/images/north-east-india/Wild Assam & Arunachal/Wild Assam & Arunachal_page-0001.jpg",
+        "/images/north-east-india/Wild Assam & Arunachal/Wild Assam & Arunachal_page-0002.jpg",
+        "/images/north-east-india/Wild Assam & Arunachal/Wild Assam & Arunachal_page-0003.jpg",
+        "/images/north-east-india/Wild Assam & Arunachal/Wild Assam & Arunachal_page-0004.jpg",
+        "/images/north-east-india/Wild Assam & Arunachal/Wild Assam & Arunachal_page-0005.jpg",
+      ],
+    },
+     {
+      id: 128,
+      slug: "Wildlife & Nature Tour of Assam and Arunachal Pradesh",
+      title: "Wildlife & Nature Tour of Assam and Arunachal Pradesh",
+      images: [
+        "/images/north-east-india/Wildlife & Nature Tour of Assam and Arunachal Pradesh/Wildlife & Nature Tour of Assam and Arunachal Pradesh_page-0001.jpg",
+        "/images/north-east-india/Wildlife & Nature Tour of Assam and Arunachal Pradesh/Wildlife & Nature Tour of Assam and Arunachal Pradesh_page-0002.jpg",
+        "/images/north-east-india/Wildlife & Nature Tour of Assam and Arunachal Pradesh/Wildlife & Nature Tour of Assam and Arunachal Pradesh_page-0003.jpg",
+        "/images/north-east-india/Wildlife & Nature Tour of Assam and Arunachal Pradesh/Wildlife & Nature Tour of Assam and Arunachal Pradesh_page-0004.jpg",
+        "/images/north-east-india/Wildlife & Nature Tour of Assam and Arunachal Pradesh/Wildlife & Nature Tour of Assam and Arunachal Pradesh_page-0005.jpg",
+      ],
+    },
+     {
+      id: 129,
+      slug: "Wildlife Safari of Assam",
+      title: "Wildlife Safari of Assam",
+      images: [
+        "/images/north-east-india/Wildlife Safari of Assam/Wildlife Safari of Assam_page-0001.jpg",
+        "/images/north-east-india/Wildlife Safari of Assam/Wildlife Safari of Assam_page-0002.jpg",
+        "/images/north-east-india/Wildlife Safari of Assam/Wildlife Safari of Assam_page-0003.jpg",
+        "/images/north-east-india/Wildlife Safari of Assam/Wildlife Safari of Assam_page-0004.jpg",
+        "/images/north-east-india/Wildlife Safari of Assam/Wildlife Safari of Assam_page-0005.jpg",
+      ],
+    },     
+  ],
+
   goa: [
     {
       id: 103,   
@@ -79,7 +212,7 @@ export const domesticPackage = {
     ],
   },
   {
-      id: 104,   
+    id: 104,   
     slug: "darshan-tour-pack",
     title: "Darshan Tour Pack – 4 Days / 3 Nights",
     images: [
@@ -153,7 +286,7 @@ export const domesticPackage = {
 ],
   utrakhand: [
     {
-      id: 107,   
+      id: 118,   
     slug: "utrakhand-tour-pack",
     title: "Utrakhand Tour – 7 Days / 6 Nights",
     images: [
@@ -296,20 +429,20 @@ export const domesticPackage = {
     ],
   },
   ],
-   northeast:[
-      {
-    id: 116,    
-    slug: "north-east-tour-pack",
-    title: "Northeast India Tour – 10 Days / 9 Nights",
-    images: [
-      "/images/north-east-tour/north-east-tour-pack/page1.jpg",
-      "/images/north-east-tour/north-east-tour-pack/page2.jpg",
-      "/images/north-east-tour/north-east-tour-pack/page3.jpg",
-      "/images/north-east-tour/north-east-tour-pack/page4.jpg",
-      "/images/north-east-tour/north-east-tour-pack/page5.jpg",
-    ]
-    }
-  ],
+  //  northeast:[
+  //     {
+  //   id: 116,    
+  //   slug: "north-east-tour-pack",
+  //   title: "Northeast India Tour – 10 Days / 9 Nights",
+  //   images: [
+  //     "/images/north-east-tour/north-east-tour-pack/page1.jpg",
+  //     "/images/north-east-tour/north-east-tour-pack/page2.jpg",
+  //     "/images/north-east-tour/north-east-tour-pack/page3.jpg",
+  //     "/images/north-east-tour/north-east-tour-pack/page4.jpg",
+  //     "/images/north-east-tour/north-east-tour-pack/page5.jpg",
+  //   ]
+  //   }
+  // ],
   mussoorie:[
     {
     id: 117,  

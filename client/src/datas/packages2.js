@@ -1,6 +1,6 @@
 // datas/packages.js
 export const packages2 = [
-   {
+  {
     id: 101,
     title: "Manali Getaway",
     location: "Manali, India",
@@ -22,6 +22,16 @@ export const packages2 = [
     image: "https://charzanholidays.com/wp-content/uploads/2024/07/blog-experience-shikara-ride-in-dal-lake-1637909418.jpg",
   },
   {
+    id: 100,
+    title: "North East India Tribal Tour",
+    location: "Arunachal Pradesh, Assam, India",
+    slug: "northeast", // Optional slug for consistency
+    duration: "7 Days / 6 Nights",
+    price: 39599,
+    description:"Breathtaking views, cozy chalets, and mountain adventures await you.",
+    image: "https://d2w184mfj9gts1.cloudfront.net/blog/ca1e4766-c2f4-42e5-86ee-6da01430708b.jpg",
+  },
+  {
     id: 103,
     title: "Goa Beach Retreat",
     location: "Goa, India",
@@ -31,7 +41,7 @@ export const packages2 = [
     description: "Luxury shopping, desert safari, and stunning skyscrapers.",
     image: "https://assets.cntraveller.in/photos/65169715f1f1534fc4e0f24d/4:3/w_1640,h_1230,c_limit/W%20Goa.jpg",
   }, 
-    {
+  {
     id: 104,
     title: "Char Dham Yatra",
     location: "Rajasthan, India",
@@ -51,7 +61,7 @@ export const packages2 = [
     description: "Experience the spiritual and cultural richness of Rajasthan's scenic beauty.",
     image: "https://rajasthanyatra.in/blog/wp-content/uploads/2024/08/Customised-travel-packages-for-Rajasthan.webp",
   },
-   {
+  {
     id: 106,
     title: "Utrakhand Tour",
     location: "Utrakhand, India",
@@ -101,18 +111,18 @@ export const packages2 = [
     description: "Experience the breathtaking landscapes and unique culture of Ladakh, a high-altitude desert in the Indian Himalayas.",
     image: "https://i0.wp.com/www.tusktravel.com/blog/wp-content/uploads/2022/01/Leh-Ladakh-Trekking.jpg?resize=800%2C547&ssl=1",
   },
-    {
-    id: 111,
-    title: "North East India Tribal Tour",
-    location: "North East India",
-    slug: "northeast",
-    lat: 26.8778,
-    lng: 94.2015,
-    duration: "9 Days / 8 Nights 04 Audults*price per person",
-    price: 38500,
-    description: "Explore the rich tribal cultures and scenic beauty of North East India.",
-    image: "https://northeastexplorers.in/wp-content/uploads/2025/11/mokochung-nagaland-scaled.jpg",
-  },
+  //   {
+  //   id: 111,
+  //   title: "North East India Tribal Tour",
+  //   location: "North East India",
+  //   slug: "northeast",
+  //   lat: 26.8778,
+  //   lng: 94.2015,
+  //   duration: "9 Days / 8 Nights 04 Audults*price per person",
+  //   price: 38500,
+  //   description: "Explore the rich tribal cultures and scenic beauty of North East India.",
+  //   image: "https://northeastexplorers.in/wp-content/uploads/2025/11/mokochung-nagaland-scaled.jpg",
+  // },
   {
     id: 112,
     title: "MASOORI TOUR PACKAGE",
