@@ -193,6 +193,56 @@ export const domesticPackage = {
     },     
   ],
 
+goldentriangle: [
+    {
+      id: 130,
+      slug: "golden-triangle-essentials",
+      title: "Golden Triangle Tour – 7 Days / 6 Nights",
+      images: [ 
+        "/images/golden-triangle/golden-triangle-essentials/Benevolent_World_01_Golden_Triangle_Essentials_page-0001.jpg",
+        "/images/golden-triangle/golden-triangle-essentials/Benevolent_World_01_Golden_Triangle_Essentials_page-0002.jpg",
+        "/images/golden-triangle/golden-triangle-essentials/Benevolent_World_01_Golden_Triangle_Essentials_page-0003.jpg",
+        "/images/golden-triangle/golden-triangle-essentials/Benevolent_World_01_Golden_Triangle_Essentials_page-0004.jpg",
+      ],
+   },
+   {
+    id: 131,
+    slug: "grand-rajasthan-discovery",
+    title: "Golden Triangle Classic – 13 Days / 12 Nights",
+    images: [
+      "/images/golden-triangle/grand-rajasthan-discovery/Benevolent_World_04_Grand_Rajasthan_Discovery_page-0001.jpg",
+      "/images/golden-triangle/grand-rajasthan-discovery/Benevolent_World_04_Grand_Rajasthan_Discovery_page-0002.jpg",
+      "/images/golden-triangle/grand-rajasthan-discovery/Benevolent_World_04_Grand_Rajasthan_Discovery_page-0003.jpg",
+      "/images/golden-triangle/grand-rajasthan-discovery/Benevolent_World_04_Grand_Rajasthan_Discovery_page-0004.jpg",
+    ],
+  },
+    
+   {
+    id: 132,
+    slug: "rajasthan-desert-&-lakes",
+    title: "Rajasthan Desert & Lakes – 11 Days / 10 Nights",
+    images: [
+      "/images/golden-triangle/rajasthan-desert-&-lakes/Benevolent_World_03_Rajasthan_Desert_and_Lakes_page-0001.jpg",
+      "/images/golden-triangle/rajasthan-desert-&-lakes/Benevolent_World_03_Rajasthan_Desert_and_Lakes_page-0002.jpg",
+      "/images/golden-triangle/rajasthan-desert-&-lakes/Benevolent_World_03_Rajasthan_Desert_and_Lakes_page-0003.jpg",
+      "/images/golden-triangle/rajasthan-desert-&-lakes/Benevolent_World_03_Rajasthan_Desert_and_Lakes_page-0004.jpg",
+    ],
+   },
+    
+   {
+       id: 133,
+    slug: "royal-rajasthan-highlights",
+    title: "Rajasthan Heritage & Desert – 9 Days / 8 Nights",
+    images: [
+      "/images/golden-triangle/royal-rajasthan-highlights/Benevolent_World_02_Royal_Rajasthan_Highlights_page-0001.jpg",
+      "/images/golden-triangle/royal-rajasthan-highlights/Benevolent_World_02_Royal_Rajasthan_Highlights_page-0002.jpg",
+      "/images/golden-triangle/royal-rajasthan-highlights/Benevolent_World_02_Royal_Rajasthan_Highlights_page-0003.jpg",
+      "/images/golden-triangle/royal-rajasthan-highlights/Benevolent_World_02_Royal_Rajasthan_Highlights_page-0004.jpg",
+    ],
+
+   },
+  ],  
+
   goa: [
     {
       id: 103,   

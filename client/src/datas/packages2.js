@@ -31,6 +31,16 @@ export const packages2 = [
     description:"Breathtaking views, cozy chalets, and mountain adventures await you.",
     image: "https://d2w184mfj9gts1.cloudfront.net/blog/ca1e4766-c2f4-42e5-86ee-6da01430708b.jpg",
   },
+    {
+    id: 100,
+    title: "Golden Triangle Tour",
+    location: "Delhi, Agra, Jaipur India",
+    slug: "goldentriangle", // Optional slug for consistency
+    duration: "7 Days / 6 Nights",
+    price: 146940,
+    description:"Breathtaking views, cozy chalets, and mountain adventures await you.",
+    image: "https://media.easemytrip.com/media/Blog/India/637684210632869361/637684210632869361IOxoa8.jpg",
+  },
   {
     id: 103,
     title: "Goa Beach Retreat",
