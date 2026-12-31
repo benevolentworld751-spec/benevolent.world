@@ -36,4 +36,13 @@ export const packages = [
     price: 139999,
     image: "https://www.lgtholidays.com/wp-content/uploads/2025/05/brilliant-baku-trip-packages.jpg",
   },
+  {
+    id: 4,
+    title: "BALI ISLAND EXPLORER PASS",
+    location: "indonesia",
+    slug: "bali", // Matches packageImages.bali
+    duration: "7DAYS/6NIGHTS",
+    price: 199999,
+    image: "https://res.klook.com/image/upload/fl_lossy.progressive,w_750,c_limit,q_60/Mobile/City/olvu6sgb3dcdjwlcpts3.jpg",
+  }
 ];

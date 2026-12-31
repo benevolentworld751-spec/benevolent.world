@@ -152,6 +152,7 @@ const AddPackages = () => {
           <option value="Flight">Flight</option>
           <option value="Train">Train</option>
           <option value="Boat">Boat</option>
+          <option value="Bus">Bus</option>
           <option value="Other">Other</option>
         </select>
         <textarea

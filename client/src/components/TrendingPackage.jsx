@@ -12,6 +12,10 @@ const trendingData = [
   { id: 5, title: "Da Nang & Hoi An", image: "/images/trending/Vietnam Da nand Hanoi.png" },
   { id: 6, title: "Ba Na Hills", image: "/images/trending/Vietnam Ba na Hills.png" },
   { id: 7, title: "Phu Quoc", image: "/images/trending/Vietnam pha qouc.png" },
+  { id: 8, title: "Armenia", image: "/images/trending/armenia.png" },
+  { id: 9, title: "Azerbaijan", image: "/images/trending/Azerbaijan.png" },
+  { id: 10, title: "Georgia", image: "/images/trending/Georgia.png" },
+  { id: 11, title: "France", image: "/images/trending/France.png" },
 ];
 
 const TrendingPackages = () => {

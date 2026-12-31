@@ -21,6 +21,7 @@ export const packageImages = {
       ],
     },
     ],
+
   georgia: [
       {
       id: 1,
@@ -150,6 +151,40 @@ export const packageImages = {
         "/images/azerbaijan/private-tour-7days/page2.jpg",
         "/images/azerbaijan/private-tour-7days/page3.jpg",
         "/images/azerbaijan/private-tour-7days/page4.jpg",
+      ],
+    },
+  ],
+
+  bali: [
+    {
+      id: 10,
+      slug: "bali-island-explorer-pass",
+      title: "BALI ISLAND EXPLORER PASS",
+      images: [
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0001.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0002.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0003.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0004.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0005.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0006.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0007.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0008.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0009.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0010.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0011.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0012.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0013.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0014.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0015.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0016.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0017.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0018.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0019.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0020.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0021.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0022.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0023.jpg",
+        "/images/bali/bali-island-explorer-pass/Bali Tour Package for upload website_page-0024.jpg",
       ],
     },
   ],
